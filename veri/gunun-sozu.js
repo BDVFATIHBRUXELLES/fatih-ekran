@@ -3,15 +3,15 @@
 window.FATIH_GUNUN_SOZU = {
  "tarih": "2026-11-29",
  "ayet": {
-  "metin": "O gün ki ne mal fayda verir ne oğullar! Allah’a arınmış bir kalp ile gelen başka.",
-  "kaynak": "Şu'arâ, 26/88-89"
+  "metin": "Gökleri, yeri ve bu ikisi içinde yaydığı canlıları yaratması, O'nun varlığının delillerindendir. O, dilediği zaman, onları bir araya getirmeye de gücü yetendir.",
+  "kaynak": "Şu'arâ, 42/29"
  },
  "hadis": {
-  "metin": "Kulun Rabbine en yakın olduğu (an) secde hâlidir.Öyleyse (secdede iken) çokça dua ediniz.",
-  "kaynak": "Müslim, \"Salât\", 215"
+  "metin": "Küçüklerimize merhamet etmeyen, büyüklerimize saygı göstermeyen bizden değildir.",
+  "kaynak": "Tirmizî, “Birr ”, 15"
  },
  "dua": {
-  "metin": "Mümin kardeşlerimizin halleriyle hallenebilmeyi, dertleriyle dertlenebilmeyi, acılarını acımız, sevinçlerini sevincimiz bilmeyi nasip eyle Allah’ım.",
+  "metin": "Bizleri, insanlığın barış ve huzuru için hayrın anahtarı şerrin kilidi olanlardan eyle Allah’ım.",
   "kaynak": ""
  }
 };
