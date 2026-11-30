@@ -32,6 +32,10 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
+        with:
+          # Tetiklendiği andaki değil, çalışmaya başladığı andaki son durumu al: art arda gelen iki sayım
+          # aynı dosyaları (havuz.json, kapak görselleri) eski bir durumdan değiştirip gönderimde çakışmasın.
+          ref: ${{ github.ref_name }}
 
       - name: Mollie'den say
         env:
