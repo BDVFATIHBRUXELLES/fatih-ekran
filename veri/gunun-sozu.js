@@ -3,15 +3,15 @@
 window.FATIH_GUNUN_SOZU = {
  "tarih": "2026-11-30",
  "ayet": {
-  "metin": "Gökleri, yeri ve bu ikisi içinde yaydığı canlıları yaratması, O'nun varlığının delillerindendir. O, dilediği zaman, onları bir araya getirmeye de gücü yetendir.",
-  "kaynak": "Şu'arâ, 42/29"
+  "metin": "Kim âhiret kazancını isterse, onun kazancını artırırız. Kim de dünya kazancını isterse, ona da istediğinden veririz, fakat onun ahirette hiçbir payı yoktur.",
+  "kaynak": "Şûra, 42/20"
  },
  "hadis": {
-  "metin": "Küçüklerimize merhamet etmeyen, büyüklerimize saygı göstermeyen bizden değildir.",
-  "kaynak": "Tirmizî, “Birr ”, 15"
+  "metin": "Lezzetleri yok eden ölümü çokça anın",
+  "kaynak": "Tirmizî, Zühd, 4"
  },
  "dua": {
-  "metin": "Bizleri, insanlığın barış ve huzuru için hayrın anahtarı şerrin kilidi olanlardan eyle Allah’ım.",
+  "metin": "Bizleri, dünyanın neresinde olursa olsun açların, yoksulların, mahrumların, mağdurların, zulme uğramışların haklarına dikkat kesilenlerden, onların dertleriyle dertlenenlerden, acılarına ortak olanlardan eyle Allah’ım.",
   "kaynak": ""
  }
 };
