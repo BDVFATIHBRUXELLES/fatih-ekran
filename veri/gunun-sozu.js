@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-11-30",
+ "tarih": "2026-12-01",
  "ayet": {
-  "metin": "Kim âhiret kazancını isterse, onun kazancını artırırız. Kim de dünya kazancını isterse, ona da istediğinden veririz, fakat onun ahirette hiçbir payı yoktur.",
-  "kaynak": "Şûra, 42/20"
+  "metin": "Başınıza her ne musibet gelirse kendi yaptıklarınız yüzündendir. O, yine de çoğunu affeder.",
+  "kaynak": "Şûra, 42/30"
  },
  "hadis": {
-  "metin": "Lezzetleri yok eden ölümü çokça anın",
-  "kaynak": "Tirmizî, Zühd, 4"
+  "metin": "Muhakkak ki Allah nezaketle muamele eder, nezaket ve ağırbaşlılığı sever, şiddet ve kabalık karşılığında vermediğini nezaket ve ağırbaşlılık karşılığında verir.",
+  "kaynak": "Ebu Davud, “Edeb”, 10"
  },
  "dua": {
-  "metin": "Bizleri, dünyanın neresinde olursa olsun açların, yoksulların, mahrumların, mağdurların, zulme uğramışların haklarına dikkat kesilenlerden, onların dertleriyle dertlenenlerden, acılarına ortak olanlardan eyle Allah’ım.",
+  "metin": "Bizleri hakka, hakikate, adalete, ahlak ve fazilete çağıranlardan, hakkı anlatanlardan, hakikati duyuranlardan, adaleti yüceltenlerden, sevgiyi yayanlardan eyle Allah’ım.",
   "kaynak": ""
  }
 };
