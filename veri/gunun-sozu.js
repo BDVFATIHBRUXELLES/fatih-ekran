@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-01",
+ "tarih": "2026-12-02",
  "ayet": {
-  "metin": "Başınıza her ne musibet gelirse kendi yaptıklarınız yüzündendir. O, yine de çoğunu affeder.",
-  "kaynak": "Şûra, 42/30"
+  "metin": "Ailene namazı emret ve kendin de ona devam et. Senden rızık istemiyoruz. Sana da biz rızık veriyoruz. Güzel sonuç Allah'a karşı gelmekten sakınanlarındır.",
+  "kaynak": "Tâ-Hâ, 20/132"
  },
  "hadis": {
-  "metin": "Muhakkak ki Allah nezaketle muamele eder, nezaket ve ağırbaşlılığı sever, şiddet ve kabalık karşılığında vermediğini nezaket ve ağırbaşlılık karşılığında verir.",
-  "kaynak": "Ebu Davud, “Edeb”, 10"
+  "metin": "Mü’min ülfet eden (insanlarla iyi geçinen) kişidir. İnsanlarla iyi geçinmeyen ve kendisi ile geçinilmeyen kişide hayır yoktur.",
+  "kaynak": "Ahmed b. Hanbel, II, 4, 5, 335"
  },
  "dua": {
-  "metin": "Bizleri hakka, hakikate, adalete, ahlak ve fazilete çağıranlardan, hakkı anlatanlardan, hakikati duyuranlardan, adaleti yüceltenlerden, sevgiyi yayanlardan eyle Allah’ım.",
+  "metin": "Kirlerimizden arındır, günahlarımızdan temizle bizi Allah’ım.",
   "kaynak": ""
  }
 };
