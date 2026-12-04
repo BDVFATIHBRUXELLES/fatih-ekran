@@ -21,6 +21,7 @@
            "yan" ise (dikey videolar için) video ortada tam yükseklikte durur, iki yanında aynı bilgiler ve oran büyük yazılır;
            video 608×1080 hazırlanır.
   ekran  : hangi ekranlarda görünsün ("mescit", "cay"). Yazılmazsa hepsinde görünür.
+  gun    : haftanın hangi günlerinde görünsün: 0 Pazar, 1 Pazartesi ... 5 Cuma, 6 Cumartesi (ör. gun: [5] yalnız cuma)
   bas/bit: gösterimin ilk ve son günü (YYYY-AA-GG). Yazılmazsa süresiz.
 
   Videolar içerik yarısını tam doldursun diye 960×1080 hazırlanır: dikey video ortada,
@@ -31,6 +32,7 @@ window.FATIH_PLAYLIST = [
   { tip: "video", dosya: "medya/FATIH_TrenPeronda_EKRAN.mp4", tam: true, bant: "yan", bit: "2026-12-31" },
   { tip: "kampanya", sure: 20 },
   { tip: "video", dosya: "medya/FATIH_Kulliye5EkBina_GENIS.mp4", bit: "2026-12-31" },
+  { tip: "pano", gun: [5], sure: 20, dosya: "medya/cuma-pano.jpg", baslik: "Hayırlı Cumalar", aciklama: "Cuma namazı için camimizde buluşalım." },
   { tip: "soz", tur: "ayet", sure: 22 },
   { tip: "site", sure: 15 },
   { tip: "video", dosya: "medya/FATIH_5Bina3D_GENIS.mp4", bit: "2026-12-31" },

@@ -1075,6 +1075,8 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
   }
   var sira = -1, aktif = null, hataSayisi = 0, gorselSayaci = null;
 
+  /* "2026-12-04" -> haftanın günü (0 Pazar ... 5 Cuma ... 6 Cumartesi); tarih anahtarı Brüksel gününe aittir */
+  function haftaGunu(anahtar) { var p = anahtar.split("-"); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay(); }
   function gecerliListe() {
     var P = window.FATIH_PLAYLIST || [], bugun = gunAnahtari(simdi()), sonuc = [], i;
     for (i = 0; i < P.length; i++) {
@@ -1087,6 +1089,7 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
       if (o.ekran && o.ekran.indexOf(ekran) === -1) continue;
       if (o.bas && bugun < o.bas) continue;
       if (o.bit && bugun > o.bit) continue;
+      if (o.gun && o.gun.indexOf(haftaGunu(bugun)) === -1) continue;
       sonuc.push(o);
     }
     return sonuc;
@@ -1255,7 +1258,7 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
      Ekran, veri/surum.js dosyasına iki dakikada bir bakar. Oradaki sürüm bu sayfanınkinden
      farklıysa sayfayı yeni adresle baştan yükler; böylece tarayıcının eski kopyası kullanılmaz.
      Sayfa her değiştiğinde SURUM ve veri/surum.js birlikte artırılır. */
-  var SURUM = "28";
+  var SURUM = "29";
   el("surum-etiket").textContent = "sürüm " + SURUM;
   function surumDenetle() {
     var s = document.createElement("script");
