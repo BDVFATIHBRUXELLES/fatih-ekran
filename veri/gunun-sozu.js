@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-04",
+ "tarih": "2026-12-05",
  "ayet": {
-  "metin": "Ebû Leheb’in elleri kurusun! Kurudu zaten.Ona ne malı fayda verdi ne de kazandığı başka şeyler. O, alev alev yanan ateşe atılacak! Dedikodu yapıp söz taşıyan karısı da. Boynunda da ipten bükülmüş bir halat bulunacak.",
-  "kaynak": "Tebbet, 111/1-5"
+  "metin": "Mallarınız ve çocuklarınız ancak birer imtihandır; Allah katında ise büyük bir mükafat vardır.",
+  "kaynak": "Tegâbûn, 64/15"
  },
  "hadis": {
-  "metin": "Münafığın alâmeti üçtür: Konuşunca yalan söyler, söz verince sözünde durmaz, kendisine bir şey emanet edilince hıyanet eder.",
-  "kaynak": "Buhârî,\" İman\", 24; Müslim, \"İman\", 25."
+  "metin": "Müslüman dilinden ve elinden Müslümanların emin olduğu kimsedir. Muhacir de Allah’ın yasakladığı şeylerden kaçınan kimsedir.",
+  "kaynak": "Buhari, “İman”, 4, 5; Müslim, “İman”, 64"
  },
  "dua": {
-  "metin": "İçimizdeki bencilliği, öfkeyi, kibri, gururu, nefreti, ihtirası, hasedi, fitne ve fesadı gönül dünyamızdan atmayı bizlere lütfeyle Allah’ım.",
+  "metin": "Tevazuyu, diğergamlığı, sevgiyi, hayırda yarışmayı ve cömertliği bizlere lütfeyle Allah’ım.",
   "kaynak": ""
  }
 };
