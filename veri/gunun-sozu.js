@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-03",
+ "tarih": "2026-12-04",
  "ayet": {
-  "metin": "Ey iman edenler! Kendinizi ve ailenizi, yakıtı insanlar ve taşlar olan ateşten koruyun…",
-  "kaynak": "Tahrim, 66/6"
+  "metin": "Ebû Leheb’in elleri kurusun! Kurudu zaten.Ona ne malı fayda verdi ne de kazandığı başka şeyler. O, alev alev yanan ateşe atılacak! Dedikodu yapıp söz taşıyan karısı da. Boynunda da ipten bükülmüş bir halat bulunacak.",
+  "kaynak": "Tebbet, 111/1-5"
  },
  "hadis": {
-  "metin": "Müminin işi tuhaftır, her işi hayırdır. Bu, yalnız mümine özgü bir şeydir. Sevindirici bir işle karşılaşsa şükreder, o iş kendisi hakkında hayırlı olur. Üzücü bir işle karşılaşsa sabreder, kendisi için hayırlı olur.",
-  "kaynak": "Müslim, “Zühd”, 64"
+  "metin": "Münafığın alâmeti üçtür: Konuşunca yalan söyler, söz verince sözünde durmaz, kendisine bir şey emanet edilince hıyanet eder.",
+  "kaynak": "Buhârî,\" İman\", 24; Müslim, \"İman\", 25."
  },
  "dua": {
-  "metin": "Kur’an’ı; kalplerimizin gıdası, ruhlarımızın şifası, kabirlerimizin ziyası, maddî ve manevî dertlerimizin devası eyle Allah’ım.",
+  "metin": "İçimizdeki bencilliği, öfkeyi, kibri, gururu, nefreti, ihtirası, hasedi, fitne ve fesadı gönül dünyamızdan atmayı bizlere lütfeyle Allah’ım.",
   "kaynak": ""
  }
 };
