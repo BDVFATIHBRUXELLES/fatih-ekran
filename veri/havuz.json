@@ -3,8 +3,8 @@
   "baslangicTarihi": "2026-11-24",
   "hedef": 4000000,
   "online": {
-    "toplam": 16371,
-    "adet": 231
+    "toplam": 16381,
+    "adet": 232
   },
   "cihaz": {
     "toplam": 1298.5,
@@ -15,7 +15,7 @@
     "adet": null,
     "tarih": "2026-12-04"
   },
-  "toplam": 2725208.5,
+  "toplam": 2725218.5,
   "gun": {
     "tarih": "2026-12-05",
     "basi": 2725168.5,
@@ -24,5 +24,5 @@
       "gelen": 5495.5
     }
   },
-  "guncelleme": "2026-12-05T07:31:08.037Z"
+  "guncelleme": "2026-12-05T07:50:53.689Z"
 }
