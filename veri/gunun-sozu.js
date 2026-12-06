@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-06",
+ "tarih": "2026-12-07",
  "ayet": {
-  "metin": "Allah'ın izni olmaksızın hiçbir musibet başa gelmez. Kim Allah'a inanırsa, Allah onun kalbini doğruya iletir. Allah her şeyi hakkıyla bilendir.",
-  "kaynak": "Tegâbün, 64/11"
+  "metin": "Allah'a itaat edin, peygambere de itaat edin. Eğer yüz çevirirseniz, bilin ki elçimize düşen sadece apaçık bir tebliğdir.",
+  "kaynak": "Tegâbün, 64/12"
  },
  "hadis": {
-  "metin": "Müslüman olan, kendisine yeteri kadar rızık verilen, Allah’ın kendisine verdiği nimete kanâat eden kimse şüphesiz kurtuluşa ermiştir.",
-  "kaynak": "Müslim, \"Zekât\", 125; Tirmizî,\" Zühd\",35; İbni Mâce, \"Zühd\", 9)."
+  "metin": "Müslüman, bir ağaç diker, o ağaçtan insan, hayvan veya kuş istifade ederse bu, kıyamet gününe kadar o kimse için sadaka olur.",
+  "kaynak": "Müslim, \"Müsâkât\", 10."
  },
  "dua": {
-  "metin": "Bizlere hayırlı işler, helâl ve bereketli kazançlar nasip eyle Allah'ım.",
+  "metin": "Yuvalarımıza, aile ocağımıza mutluluk, huzur ve saadetler ihsan eyle Allah'ım.",
   "kaynak": ""
  }
 };
