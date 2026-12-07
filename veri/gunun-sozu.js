@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-07",
+ "tarih": "2026-12-08",
  "ayet": {
-  "metin": "Allah'a itaat edin, peygambere de itaat edin. Eğer yüz çevirirseniz, bilin ki elçimize düşen sadece apaçık bir tebliğdir.",
-  "kaynak": "Tegâbün, 64/12"
+  "metin": "Allah, kendisinden başka hiçbir ilah bulunmayandır. Mü'minler yalnız Allah'a tevekkül etsinler.",
+  "kaynak": "Tegâbün, 64/13"
  },
  "hadis": {
-  "metin": "Müslüman, bir ağaç diker, o ağaçtan insan, hayvan veya kuş istifade ederse bu, kıyamet gününe kadar o kimse için sadaka olur.",
-  "kaynak": "Müslim, \"Müsâkât\", 10."
+  "metin": "Müslüman, dilinden ve elinden insanların selâmette olduğu kişidir. Mümin ise insanların canları ve malları konusunda (kendilerine zarar vermeyeceğinden) emin oldukları kişidir.",
+  "kaynak": "Nesâî, \"Îmân ve şerâiuh\", 8"
  },
  "dua": {
-  "metin": "Yuvalarımıza, aile ocağımıza mutluluk, huzur ve saadetler ihsan eyle Allah'ım.",
+  "metin": "Bizlere; Allaha ve Peygambere itaat eden, ana ve babasına hürmet eden, insanlığa hizmet eden hayırlı evlatlar ve nesiller bahşeyle Allah'ım.",
   "kaynak": ""
  }
 };
