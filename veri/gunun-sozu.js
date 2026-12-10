@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-09",
+ "tarih": "2026-12-10",
  "ayet": {
-  "metin": "Gücünüz yettiği kadar Allah'a karşı gelmekten sakının. Dinleyin, itaat edin, kendi iyiliğiniz için harcayın. Kim nefsinin cimriliğinden korunursa işte onlar kurtuluşa erenlerin ta kendileridir.",
-  "kaynak": "Tegâbün, 64/16"
+  "metin": "Ey iman edenler! Allah'tan korkun ve doğrularla beraber olun.",
+  "kaynak": "Tevbe, 9/119"
  },
  "hadis": {
-  "metin": "Müslüman, Müslüman’ın kardeşidir, ona hainlik yapmaz, ona yalan söylemez, onu yüzüstü bırakmaz….",
-  "kaynak": "Tirmizî, \"Birr\", 18"
+  "metin": "Müslüman, Müslümanın kardeşidir. Kusurunu açıkça söylemeden, bir Müslümanın diğerine herhangi bir ayıplı malı satması helâl değildir.",
+  "kaynak": "İbn Mâce, \"Ticâret\", 45"
  },
  "dua": {
-  "metin": "Yavrularımıza, hayırlı kısmetler, başarı, huzur, bereket ve sağlık içinde bir ömür lütfeyle! Onları her türlü kötülüklerden ve zararlı alışkanlıklardan muhafaza eyle Allah'ım.",
+  "metin": "Yetimleri, öksüzleri, garipleri, kimsesizleri mahzun ve boynu bükük bırakma. Allah'ım\".",
   "kaynak": ""
  }
 };
