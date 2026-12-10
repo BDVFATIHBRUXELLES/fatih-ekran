@@ -280,8 +280,8 @@
     "kip": "dokum",
     "durum": "tamam",
     "dahil": {
-      "adet": 13,
-      "toplam": 1210
+      "adet": 14,
+      "toplam": 1235
     },
     "haric": {
       "adet": 0
@@ -290,8 +290,8 @@
       {
         "ad": "•••",
         "yontem": "bancontact",
-        "adet": 7,
-        "toplam": 270
+        "adet": 8,
+        "toplam": 295
       },
       {
         "ad": "•••",
