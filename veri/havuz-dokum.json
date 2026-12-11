@@ -280,8 +280,8 @@
     "kip": "dokum",
     "durum": "tamam",
     "dahil": {
-      "adet": 16,
-      "toplam": 1295
+      "adet": 17,
+      "toplam": 1305
     },
     "haric": {
       "adet": 0
@@ -289,15 +289,15 @@
     "gruplar": [
       {
         "ad": "•••",
-        "yontem": "belfius",
-        "adet": 4,
-        "toplam": 115
+        "yontem": "bancontact",
+        "adet": 9,
+        "toplam": 305
       },
       {
         "ad": "•••",
-        "yontem": "bancontact",
-        "adet": 8,
-        "toplam": 295
+        "yontem": "belfius",
+        "adet": 4,
+        "toplam": 115
       },
       {
         "ad": "•••",
