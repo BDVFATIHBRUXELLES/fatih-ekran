@@ -314,13 +314,13 @@
     ],
     "cihaz": {
       "kip": "say",
-      "adet": 48,
-      "toplam": 3517.55,
+      "adet": 49,
+      "toplam": 3553.55,
       "cihazlar": [
         {
           "cihaz": "…ESMJ",
-          "adet": 44,
-          "toplam": 2537.5
+          "adet": 45,
+          "toplam": 2573.5
         },
         {
           "cihaz": "…AUZJ",
