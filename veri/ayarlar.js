@@ -17,7 +17,7 @@ window.FATIH_AYARLAR = {
     bit = son gün; geçince ekran kendiliğinden eski yarı yarıya düzene (vakitler sağda) döner.
     Bu satır silinirse de eski düzen geri gelir.
   */
-  yanSayfa: { dosya: "havuz/ekran.html?duzen=yan&v=2", bit: "2026-12-31" },
+  yanSayfa: { dosya: "havuz/ekran.html?duzen=yan&v=3", bit: "2026-12-31" },
 
   /* Her mekânın ekranı ayrı davranır. */
   ekranlar: {

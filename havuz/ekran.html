@@ -10,6 +10,7 @@
          havuz/ekran.html?duzen=yan  (960×850, bölünmüş düzende sağ yarı)
   Veri: ../veri/havuz.json (dakikada bir okunur). Yalnız toplamlar gösterilir; isim ya da tek tek tutar yoktur.
   Görsel: media/pano-yusuf.jpg (caminin karakter filminden bir kare; çizim karakter).
+  Üst şeritte Türkçe söz ile Fransızca ve Flemenkçe sayfanın adresi sırayla döner (başkanın isteği 11.12.2026).
   Yazı tipi sayfanın içindedir (Nunito; SIL Open Font License). Dış bağlantı yoktur.
 -->
 <style>
@@ -27,7 +28,10 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
 #p{position:relative;overflow:hidden;background:#FFFFFF;display:flex;flex-direction:row}
 #p.tam{width:1920px;height:1080px} #p.yan{width:960px;height:850px}
 .sol{flex:none;display:flex;flex-direction:column}
-.soz{flex:none;background:#19BFB7;color:#10262E;font-weight:900;display:flex;align-items:center}
+.soz{flex:none;position:relative;background:#19BFB7;color:#10262E;font-weight:900}
+.sz{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transition:opacity .7s ease}
+.sz.on{opacity:1}
+.sz b{display:block;font-weight:900;white-space:nowrap}
 .res{flex:1 1 auto;position:relative;overflow:hidden;background:#21343A}
 .res img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
 .sag{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
@@ -70,7 +74,8 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
 
 /* ---- tam ekran 1920×1080 (sağ üst köşe ekran sisteminin saatine ayrılmıştır) ---- */
 .tam .sol{width:640px;height:1080px}
-.tam .soz{height:130px;padding:0 40px;font-size:46px;line-height:1.05}
+.tam .soz{height:130px;font-size:46px;line-height:1.05}
+.tam .sz{padding:0 40px}
 .tam .ic{padding:52px 72px 40px}
 .tam .brand{height:96px}
 .tam .brand img{width:96px;height:96px;margin-right:22px}
@@ -90,7 +95,8 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
 
 /* ---- yarım alan 960×850 (bölünmüş düzende sağ yarı) ---- */
 .yan .sol{width:300px;height:850px}
-.yan .soz{height:96px;padding:0 24px;font-size:31px;line-height:1.06}
+.yan .soz{height:96px;font-size:31px;line-height:1.06}
+.yan .sz{padding:0 24px}
 .yan .ic{padding:24px 32px 22px}
 .yan .brand{height:70px}
 .yan .brand img{width:70px;height:70px;margin-right:14px}
@@ -113,7 +119,7 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
 <body>
 <div id="sahne"><div id="p">
   <div class="sol">
-    <div class="soz"><div>Sen de at,<br>havuz dolsun.</div></div>
+    <div class="soz" id="soz"><div class="sz on"><b>Sen de at,</b><b>havuz dolsun.</b></div><div class="sz" lang="fr"><b>Faites un don</b><b class="ad">bxlfatih.com/cagnotte</b></div><div class="sz" lang="nl"><b>Doe een gift</b><b class="ad">bxlfatih.com/donatiepot</b></div></div>
     <div class="res"><img src="media/pano-yusuf.jpg" alt=""></div>
   </div>
   <div class="sag">
@@ -161,6 +167,14 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
     $("sahne").style.transform = "translate(" + Math.max(0, (window.innerWidth - W * k) / 2) + "px," + Math.max(0, (window.innerHeight - H * k) / 2) + "px) scale(" + k + ")"; }
   sigdir(); window.addEventListener("resize", sigdir);
 
+  /* Üst şerit: Türkçe söz, ardından Fransızca ve Flemenkçe sayfanın adresi sırayla görünür (eski kayan yazıdaki satırlar). */
+  var SERIT_MS = 9000, seritNo = 0, seritZ = null;
+  function seritSigdir() { var bs = document.querySelectorAll(".sz b"), i, b, yer, gen;
+    for (i = 0; i < bs.length; i++) { b = bs[i]; b.style.fontSize = ""; yer = b.parentNode.clientWidth - 2 * parseFloat(getComputedStyle(b.parentNode).paddingLeft); gen = yaziGen(b);
+      if (gen > yer && yer > 0) b.style.fontSize = (parseFloat(getComputedStyle(b).fontSize) * yer / gen * .985) + "px"; } }
+  function seritGoster(n) { var ss = document.querySelectorAll(".sz"), i; seritNo = n % ss.length; for (i = 0; i < ss.length; i++) ss[i].className = "sz" + (i === seritNo ? " on" : ""); }
+  function seritBaslat() { if (seritZ) clearInterval(seritZ); seritGoster(0); seritZ = setInterval(function () { seritGoster(seritNo + 1); }, SERIT_MS); }
+
   var durum = null, gosterilen = 0, sayac = 0;
   function sayiYaz(v) { gosterilen = v; $("cnt").textContent = fmt(v); }
   function say(nereden, nereye, ms) {      /* büyük rakam eskisinden yenisine sayarak gelir */
@@ -175,6 +189,7 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
   function giris() {      /* bölümler sırayla belirir, çubuk sıfırdan dolar, rakam başlangıç tutarından bugüne sayar */
     var es = document.querySelectorAll(".gir"), i;
     for (i = 0; i < es.length; i++) { es[i].classList.remove("gir"); void es[i].offsetWidth; es[i].classList.add("gir"); }
+    seritBaslat();
     if (!durum) return;
     p.classList.add("sifir"); $("b_fl").style.width = "0%"; void $("b_fl").offsetWidth; p.classList.remove("sifir");
     cubuk(); say(Math.min(durum.baslangic, durum.toplam), durum.toplam, 1600);
@@ -223,6 +238,8 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
       x.onreadystatechange = function () { if (x.readyState !== 4) return; if (x.status >= 200 && x.status < 300) { try { uygula(JSON.parse(x.responseText)); } catch (e) {} } };
       x.send(); } catch (e) {}
   }
+  seritSigdir(); seritBaslat();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { seritSigdir(); if (durum) sigdirYazi(); });
   cek(); setInterval(cek, YENILEME_MS);
   setInterval(function () { if (!durum) cek(); }, 10000);      /* ilk veri gelene kadar on saniyede bir yeniden dener */
   geriSayim(); setInterval(function () { geriSayim(); if (durum) kartlar(); }, 1000);
