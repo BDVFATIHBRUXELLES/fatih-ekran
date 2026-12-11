@@ -9,8 +9,9 @@
   Adres: havuz/ekran.html?duzen=tam  (1920×1080, 2 dakikalık tam ekran sırası; sağ üst köşe ekranın saatine ayrılmıştır)
          havuz/ekran.html?duzen=yan  (960×850, bölünmüş düzende sağ yarı)
   Veri: ../veri/havuz.json (dakikada bir okunur). Yalnız toplamlar gösterilir; isim ya da tek tek tutar yoktur.
-  Görsel: caminin karakter filminden 6 saniyelik sessiz döngü (çizim karakterler): tam ekranda media/pano-yusuf.mp4 (640×960),
-          yarım alanda media/pano-yusuf-yan.mp4 (320×804). Bekleme kareleri: media/pano-yusuf.jpg ve media/pano-yusuf-yan.jpg.
+  Görsel: caminin karakter filminden 10 saniyelik sessiz döngü (çizim karakterler; After Effects'te kuruldu, 11.12.2026):
+          dede Yusuf'un yanında → Yusuf altını havuza atıyor → ikisi havuz başında. Tam ekranda media/pano-film-tam.mp4 (640×960),
+          yarım alanda media/pano-film-yan.mp4 (320×804). Bekleme kareleri: media/pano-film-tam.jpg ve media/pano-film-yan.jpg.
   Üst şeritte Türkçe söz ile Fransızca ve Flemenkçe sayfanın adresi sırayla döner (başkanın isteği 11.12.2026).
   Yazı tipi sayfanın içindedir (Nunito; SIL Open Font License). Dış bağlantı yoktur.
 -->
@@ -121,7 +122,7 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
 <div id="sahne"><div id="p">
   <div class="sol">
     <div class="soz" id="soz"><div class="sz on"><b>Sen de at,</b><b>havuz dolsun.</b></div><div class="sz" lang="fr"><b>Faites un don</b><b class="ad">bxlfatih.com/cagnotte</b></div><div class="sz" lang="nl"><b>Doe een gift</b><b class="ad">bxlfatih.com/donatiepot</b></div></div>
-    <div class="res"><video id="resv" poster="media/pano-yusuf.jpg" muted loop playsinline preload="auto"></video></div>
+    <div class="res"><video id="resv" poster="media/pano-film-tam.jpg" muted loop playsinline preload="auto"></video></div>
   </div>
   <div class="sag">
     <div class="ic">
@@ -178,8 +179,8 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
 
   /* Soldaki kısa film (dede ile Yusuf, ardından Yusuf'un altını havuza atışı) yalnız sayfa görünürken oynar:
      ekran sistemi başka bir video oynatırken durur, böylece televizyon aynı anda tek video çözer. */
-  var vid = $("resv"), DURAN_AN = 4.85;      /* dururken gösterilen kare: Yusuf altın elinde, havuzun başında */
-  if (vid) { vid.poster = YAN ? "media/pano-yusuf-yan.jpg" : "media/pano-yusuf.jpg"; vid.src = YAN ? "media/pano-yusuf-yan.mp4" : "media/pano-yusuf.mp4"; }
+  var vid = $("resv"), DURAN_AN = 4.7;      /* dururken gösterilen kare: Yusuf altın elinde, havuzun başında */
+  if (vid) { vid.poster = YAN ? "media/pano-film-yan.jpg" : "media/pano-film-tam.jpg"; vid.src = YAN ? "media/pano-film-yan.mp4" : "media/pano-film-tam.mp4"; }
   function videoOynat(o) { if (!vid) return; try {
     if (o) { var q = vid.play(); if (q && q.catch) q.catch(function () {}); }
     else { vid.pause(); if (vid.readyState >= 1 && Math.abs(vid.currentTime - DURAN_AN) > .05) vid.currentTime = DURAN_AN; } } catch (e) {} }
