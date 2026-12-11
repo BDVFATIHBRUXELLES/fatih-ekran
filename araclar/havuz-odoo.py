@@ -24,6 +24,8 @@ EK = {
     "paylasim.jpg": 3423, "paylasim-fr.jpg": 3424, "paylasim-nl.jpg": 3425,
     "qr-10.png": 3426, "qr-20.png": 3427, "qr-50.png": 3428, "qr-100.png": 3429, "qr-1000.png": 3430,
     "qr-sayfa.png": 3418,
+    # 11.12.2026: E görünümü — renkli logo ve üstteki döngü film (telefon ve bilgisayar sürümleri, bekleme kareleri)
+    "logo.png": 3511, "site-film-tel.mp4": 3512, "site-film-tel.jpg": 3513, "site-film-masa.mp4": 3514, "site-film-masa.jpg": 3515,
 }
 VERI_EK = 3431  # havuz-veri.json
 
@@ -70,7 +72,10 @@ def uret(dosya, dil, yol):
         s = s.replace(GH_MEDYA + ad, url(ad, mutlak=True))
     s = degistir(s, 'src="media/drone.mp4"', 'src="%s"' % url("drone.mp4"))
     s = degistir(s, 'poster="media/kusbakisi.jpg"', 'poster="%s"' % url("kusbakisi.jpg"))
-    s = degistir(s, 'src="media/logo-white.png"', 'src="%s"' % url("logo-white.png"))
+    s = degistir(s, 'src="media/logo.png"', 'src="%s"' % url("logo.png"))   # 11.12.2026: beyaz logo yerine renkli logo
+    s = degistir(s, 'poster="media/site-film-tel.jpg"', 'poster="%s"' % url("site-film-tel.jpg"))
+    for ad in ("site-film-tel.mp4", "site-film-tel.jpg", "site-film-masa.mp4", "site-film-masa.jpg"):
+        s = degistir(s, '"media/%s"' % ad, '"%s"' % url(ad))   # sayfa betiğindeki film adresleri
     s = degistir(s, 'src="media/qr-sayfa.png"', 'src="%s"' % url("qr-sayfa.png"))
     s = degistir(s, 'src="media/qr-10.png"', 'src="%s"' % url("qr-10.png"))
     s = degistir(s, '"media/drone-ekran.mp4"', '"%s"' % url("drone-ekran.mp4"))
