@@ -26,6 +26,10 @@ EK = {
     "qr-sayfa.png": 3418,
     # 11.12.2026: E görünümü — renkli logo ve üstteki döngü film (telefon ve bilgisayar sürümleri, bekleme kareleri)
     "logo.png": 3511, "site-film-tel.mp4": 3512, "site-film-tel.jpg": 3513, "site-film-masa.mp4": 3514, "site-film-masa.jpg": 3515,
+    # 11.12.2026 akşam: 5 Bina görünümü — açılış filmi (telefon ve bilgisayar sürümleri, bekleme kareleri) ve 3D maketin yedi karesi
+    "5b-film-tel.mp4": 3525, "5b-film-tel.jpg": 3526, "5b-film-masa.mp4": 3527, "5b-film-masa.jpg": 3528,
+    "5b-maket-0.webp": 3529, "5b-maket-1.webp": 3530, "5b-maket-2.webp": 3531, "5b-maket-3.webp": 3532,
+    "5b-maket-4.webp": 3533, "5b-maket-5.webp": 3534, "5b-maket-6.webp": 3535,
 }
 VERI_EK = 3431  # havuz-veri.json
 
@@ -73,9 +77,11 @@ def uret(dosya, dil, yol):
     s = degistir(s, 'src="media/drone.mp4"', 'src="%s"' % url("drone.mp4"))
     s = degistir(s, 'poster="media/kusbakisi.jpg"', 'poster="%s"' % url("kusbakisi.jpg"))
     s = degistir(s, 'src="media/logo.png"', 'src="%s"' % url("logo.png"))   # 11.12.2026: beyaz logo yerine renkli logo
-    s = degistir(s, 'poster="media/site-film-tel.jpg"', 'poster="%s"' % url("site-film-tel.jpg"))
-    for ad in ("site-film-tel.mp4", "site-film-tel.jpg", "site-film-masa.mp4", "site-film-masa.jpg"):
+    s = degistir(s, 'poster="media/5b-film-tel.jpg"', 'poster="%s"' % url("5b-film-tel.jpg"))
+    for ad in ("5b-film-tel.mp4", "5b-film-tel.jpg", "5b-film-masa.mp4", "5b-film-masa.jpg"):
         s = degistir(s, '"media/%s"' % ad, '"%s"' % url(ad))   # sayfa betiğindeki film adresleri
+    for n in range(7):      # maket kareleri: genel görünüm iki resimde ve kartta, binalar ve bahçe düğmelerde
+        s = degistir(s, '"media/5b-maket-%d.webp"' % n, '"%s"' % url("5b-maket-%d.webp" % n), 3 if n == 0 else 1)
     s = degistir(s, 'src="media/qr-sayfa.png"', 'src="%s"' % url("qr-sayfa.png"))
     s = degistir(s, 'src="media/qr-10.png"', 'src="%s"' % url("qr-10.png"))
     s = degistir(s, '"media/drone-ekran.mp4"', '"%s"' % url("drone-ekran.mp4"))

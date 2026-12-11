@@ -147,6 +147,25 @@ PARCALAR = [
     # --- betik ---
     ('var DIL = "tr";', 'var DIL = "fr";', 'var DIL = "nl";', 1),
     ('pageUrl: "https://www.bxlfatih.com/havuz",', 'pageUrl: "https://www.bxlfatih.com/cagnotte",', 'pageUrl: "https://www.bxlfatih.com/donatiepot",', 1),
+    # --- 5 bina ---
+    ('<section class="b5" id="b5" aria-label="5 ek bina">', '<section class="b5" id="b5" aria-label="Les 5 bâtiments">', '<section class="b5" id="b5" aria-label="De 5 gebouwen">', 1),
+    ('<span><b class="m">Mavi</b> bugünümüz.</span> <span><b class="s">Sarı</b> geleceğimiz.</span>',
+     '<span><b class="m">Le bleu</b>, notre présent.</span> <span><b class="s">Le jaune</b>, notre avenir.</span>',
+     '<span><b class="m">Blauw</b> is ons heden.</span> <span><b class="s">Geel</b> is onze toekomst.</span>', 1),
+    ('<p class="b5-alt">5 ek bina · 5 hizmet alanı</p>', '<p class="b5-alt">5 bâtiments · 5 vocations</p>', '<p class="b5-alt">5 gebouwen · 5 bestemmingen</p>', 1),
+    ('alt="Fatih Camii ve alınacak beş binanın maketi"', 'alt="Maquette de la Mosquée Fatih et des cinq bâtiments à acquérir"', 'alt="Maquette van de Fatih Moskee en de vijf aan te kopen gebouwen"', 1),
+    ('</i>Bugünkü camimiz</li>', '</i>Notre mosquée aujourd\'hui</li>', '</i>Onze moskee vandaag</li>', 1),
+    ('</i>Alınacak 5 bina</li>', '</i>Les 5 bâtiments à acquérir</li>', '</i>De 5 aan te kopen gebouwen</li>', 1),
+    ('</i>Bahçe</li>', '</i>Jardin</li>', '</i>Tuin</li>', 1),
+    ('aria-label="Bina seç"', 'aria-label="Choisir un bâtiment"', 'aria-label="Kies een gebouw"', 1),
+    ('data-ad="İdari bina ve kütüphane" data-ac="Lojmanlar ve bahçe"', 'data-ad="Bâtiment administratif et bibliothèque" data-ac="Logements de fonction et jardin"', 'data-ad="Administratief gebouw en bibliotheek" data-ac="Dienstwoningen en tuin"', 1),
+    ('data-ad="Hanımlar, gençler, yaşlılar" data-ac="Her birine ayrı lokal"', 'data-ad="Femmes, jeunes, aînés" data-ac="Un local pour chacun"', 'data-ad="Vrouwen, jongeren, ouderen" data-ac="Voor elk een eigen lokaal"', 1),
+    ('data-ad="Eğitim" data-ac="Hafta sonu eğitimleri, okul sonrası etüt"', 'data-ad="Enseignement" data-ac="Cours du week-end, étude après l\'école"', 'data-ad="Onderwijs" data-ac="Weekendlessen, studiebegeleiding na school"', 1),
+    ('data-ad="Gelir getiren daireler" data-ac="Hizmetlerin kalıcı desteği"', 'data-ad="Appartements de rapport" data-ac="Un soutien durable aux services"', 'data-ad="Appartementen met huurinkomsten" data-ac="Blijvende steun voor de dienstverlening"', 1),
+    ('data-ad="Çok amaçlı salon" data-ac="Hayır çarşısı, konferans, taziye, gasilhane"', 'data-ad="Salle polyvalente" data-ac="Marché caritatif, conférences, condoléances, toilette mortuaire"', 'data-ad="Polyvalente zaal" data-ac="Liefdadigheidsmarkt, lezingen, condoleances, rituele wassing"', 1),
+    ('data-ad="Binaların arasında bir bahçe" data-ac="">Bahçe</button>', 'data-ad="Un jardin entre les bâtiments" data-ac="">Jardin</button>', 'data-ad="Een tuin tussen de gebouwen" data-ac="">Tuin</button>', 1),
+    ('data-ad="Hepsi camiye bitişik ve bağlantılı" data-ac="Bina bina gezelim: içinde ne olacak?"', 'data-ad="Tous attenants et reliés à la mosquée" data-ac="Visitons-les un à un : qu\'y aura-t-il à l\'intérieur&nbsp;?"', 'data-ad="Allemaal aangrenzend aan en verbonden met de moskee" data-ac="Gebouw per gebouw: wat komt erin?"', 1),
+    ('<h3 id="b5-ad">Hepsi camiye bitişik ve bağlantılı</h3><p id="b5-ac">Bina bina gezelim: içinde ne olacak?</p>', '<h3 id="b5-ad">Tous attenants et reliés à la mosquée</h3><p id="b5-ac">Visitons-les un à un : qu\'y aura-t-il à l\'intérieur&nbsp;?</p>', '<h3 id="b5-ad">Allemaal aangrenzend aan en verbonden met de moskee</h3><p id="b5-ac">Gebouw per gebouw: wat komt erin?</p>', 1),
 ]
 
 
