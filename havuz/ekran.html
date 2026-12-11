@@ -9,7 +9,8 @@
   Adres: havuz/ekran.html?duzen=tam  (1920×1080, 2 dakikalık tam ekran sırası; sağ üst köşe ekranın saatine ayrılmıştır)
          havuz/ekran.html?duzen=yan  (960×850, bölünmüş düzende sağ yarı)
   Veri: ../veri/havuz.json (dakikada bir okunur). Yalnız toplamlar gösterilir; isim ya da tek tek tutar yoktur.
-  Görsel: media/pano-yusuf.jpg (caminin karakter filminden bir kare; çizim karakter).
+  Görsel: caminin karakter filminden 6 saniyelik sessiz döngü (çizim karakterler): tam ekranda media/pano-yusuf.mp4 (640×960),
+          yarım alanda media/pano-yusuf-yan.mp4 (320×804). Bekleme kareleri: media/pano-yusuf.jpg ve media/pano-yusuf-yan.jpg.
   Üst şeritte Türkçe söz ile Fransızca ve Flemenkçe sayfanın adresi sırayla döner (başkanın isteği 11.12.2026).
   Yazı tipi sayfanın içindedir (Nunito; SIL Open Font License). Dış bağlantı yoktur.
 -->
@@ -33,7 +34,7 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
 .sz.on{opacity:1}
 .sz b{display:block;font-weight:900;white-space:nowrap}
 .res{flex:1 1 auto;position:relative;overflow:hidden;background:#21343A}
-.res img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.res video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;background:#21343A}
 .sag{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
 .ic{flex:1 1 auto;display:flex;flex-direction:column;justify-content:space-between}
 .brand{display:flex;align-items:center}
@@ -120,7 +121,7 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
 <div id="sahne"><div id="p">
   <div class="sol">
     <div class="soz" id="soz"><div class="sz on"><b>Sen de at,</b><b>havuz dolsun.</b></div><div class="sz" lang="fr"><b>Faites un don</b><b class="ad">bxlfatih.com/cagnotte</b></div><div class="sz" lang="nl"><b>Doe een gift</b><b class="ad">bxlfatih.com/donatiepot</b></div></div>
-    <div class="res"><img src="media/pano-yusuf.jpg" alt=""></div>
+    <div class="res"><video id="resv" poster="media/pano-yusuf.jpg" muted loop playsinline preload="auto"></video></div>
   </div>
   <div class="sag">
     <div class="ic">
@@ -174,6 +175,14 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
       if (gen > yer && yer > 0) b.style.fontSize = (parseFloat(getComputedStyle(b).fontSize) * yer / gen * .985) + "px"; } }
   function seritGoster(n) { var ss = document.querySelectorAll(".sz"), i; seritNo = n % ss.length; for (i = 0; i < ss.length; i++) ss[i].className = "sz" + (i === seritNo ? " on" : ""); }
   function seritBaslat() { if (seritZ) clearInterval(seritZ); seritGoster(0); seritZ = setInterval(function () { seritGoster(seritNo + 1); }, SERIT_MS); }
+
+  /* Soldaki kısa film (dede ile Yusuf, ardından Yusuf'un altını havuza atışı) yalnız sayfa görünürken oynar:
+     ekran sistemi başka bir video oynatırken durur, böylece televizyon aynı anda tek video çözer. */
+  var vid = $("resv"), DURAN_AN = 4.85;      /* dururken gösterilen kare: Yusuf altın elinde, havuzun başında */
+  if (vid) { vid.poster = YAN ? "media/pano-yusuf-yan.jpg" : "media/pano-yusuf.jpg"; vid.src = YAN ? "media/pano-yusuf-yan.mp4" : "media/pano-yusuf.mp4"; }
+  function videoOynat(o) { if (!vid) return; try {
+    if (o) { var q = vid.play(); if (q && q.catch) q.catch(function () {}); }
+    else { vid.pause(); if (vid.readyState >= 1 && Math.abs(vid.currentTime - DURAN_AN) > .05) vid.currentTime = DURAN_AN; } } catch (e) {} }
 
   var durum = null, gosterilen = 0, sayac = 0;
   function sayiYaz(v) { gosterilen = v; $("cnt").textContent = fmt(v); }
@@ -250,9 +259,12 @@ body{font-family:"Nunito","Trebuchet MS",Arial,sans-serif;color:#10262E;-webkit-
   window.addEventListener("message", function (e) {
     var d = e.data; if (!d || d.fatihEkran !== "video") return;
     var o = !!d.oynat; if (o === gorunur) return; gorunur = o;
-    if (o) { p.classList.remove("durdu"); if (durum) giris(); cek(); } else p.classList.add("durdu");      /* görünür olunca veri de tazelenir */
+    if (o) { p.classList.remove("durdu"); if (durum) giris(); cek(); }      /* görünür olunca veri de tazelenir */
+    else if (!YAN) p.classList.add("durdu");      /* yarım alan, solda video oynarken de görünür kalır: orada yalnız film durur, giriş hareketi yarıda donmaz */
+    videoOynat(o);
   });
-  try { if (window.parent && window.parent !== window) window.parent.postMessage({ fatihEkran: "hazir" }, "*"); } catch (e) {}
+  var cercevede = false; try { cercevede = !!(window.parent && window.parent !== window); } catch (e) { cercevede = true; }
+  if (cercevede) { try { window.parent.postMessage({ fatihEkran: "hazir" }, "*"); } catch (e) {} } else videoOynat(true);      /* tek başına açıldığında film hemen oynar */
 })();
 </script>
 </body>

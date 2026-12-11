@@ -28,7 +28,7 @@
   iki yanı aynı videonun bulanık hâliyle doludur.
 */
 window.FATIH_PLAYLIST = [
-  { tip: "sayfa", dosya: "havuz/ekran.html?duzen=tam&v=3", sure: 120, tam: true, bit: "2026-12-31" },
+  { tip: "sayfa", dosya: "havuz/ekran.html?duzen=tam&v=4", sure: 120, tam: true, bit: "2026-12-31" },
   { tip: "video", dosya: "medya/FATIH_TrenPeronda_EKRAN.mp4", tam: true, bant: "yan", bit: "2026-12-31" },
   { tip: "kampanya", sure: 20 },
   { tip: "video", dosya: "medya/FATIH_Kulliye5EkBina_GENIS.mp4", bit: "2026-12-31" },
