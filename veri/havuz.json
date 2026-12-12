@@ -7,15 +7,15 @@
     "adet": 336
   },
   "cihaz": {
-    "toplam": 5636.55,
-    "adet": 73
+    "toplam": 5640.55,
+    "adet": 74
   },
   "banka": {
     "toplam": 158343,
     "adet": null,
     "tarih": "2026-12-11"
   },
-  "toplam": 2835174.55,
+  "toplam": 2835178.55,
   "gun": {
     "tarih": "2026-12-12",
     "basi": 2835150.55,
@@ -24,5 +24,5 @@
       "gelen": 65647
     }
   },
-  "guncelleme": "2026-12-12T10:15:54.705Z"
+  "guncelleme": "2026-12-12T10:21:03.123Z"
 }
