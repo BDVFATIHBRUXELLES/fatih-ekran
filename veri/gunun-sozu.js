@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-11",
+ "tarih": "2026-12-12",
  "ayet": {
-  "metin": "Allah'ın mescitlerini, ancak Allah'a ve ahiret gününe inanan, namazı dosdoğru kılan, zekâtı veren ve Allah'tan başkasından korkmayan kimseler imar eder. İşte onların doğru yolu bulanlardan olmaları umulur.",
-  "kaynak": "Tevbe, 9/18"
+  "metin": "İman edip hicret eden ve Allah yolunda mallarıyla, canlarıyla cihad eden kimselerin mertebeleri, Allah katında daha üstündür. İşte onlar, başarıya erenlerin ta kendileridir.",
+  "kaynak": "Tevbe, 9/20"
  },
  "hadis": {
-  "metin": "Nasıl yaşarsanız öyle ölürsünüz. Nasıl ölürseniz öyle dirilirsiniz!",
-  "kaynak": "Müslim, “Cennet”, 83-84"
+  "metin": "Nefsim kudret elinde olan Allah’a yemin ederim ki, ya iyiliği emir ve kötülükten men edersiniz, yahut Allah Teâla size toplumsal kargaşa (azap) verir. Sonra kurtulmak için Allah’a yalvarırsınız da duanız kabul edilmez.",
+  "kaynak": "Tirmizî, \"Fiten,9"
  },
  "dua": {
-  "metin": "Bizi sen sevgisiz,susuz,havasız; Ve vatansız bırakma Allah'ım! Müslümanlıkla yoğrulan yurdu, Müslümansız bırakma Allah'ım!",
-  "kaynak": "Arif Nihat ASYA"
+  "metin": "Bizleri ödeyemeyeceğimiz borçtan, taşıyamayacağımız kederden, tahammül edemeyeceğimiz acıdan muhafaza eyle Allah'ım.",
+  "kaynak": ""
  }
 };
