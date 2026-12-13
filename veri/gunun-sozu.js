@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-13",
+ "tarih": "2026-12-14",
  "ayet": {
-  "metin": "Allah mü'min erkeklere ve mü'min kadınlara, ebedi olarak kalacakları, içinden ırmaklar akan cennetler ve Adn cennetlerinde çok güzel köşkler vadetti. Allah'ın rızası ise, bunların hepsinden daha büyüktür. İşte bu büyük başarıdır.",
-  "kaynak": "Tevbe, 9/72"
+  "metin": "O, elbette çok değerli bir Kur’an’dır. Korunmuş bir kitaptadır. Ona, ancak tertemiz olanlar dokunabilir. Âlemlerin Rabbi’nden indirilmiştir.",
+  "kaynak": "Vâkıa, 56/77-80"
  },
  "hadis": {
-  "metin": "Nerede olursan ol, Allah’a karşı sorumluluk bilinciyle yaşa! Kötülüğün peşine hemen onu yok edecek bir iyilik yap! İnsanlara güzel ahlakla muamele et!",
-  "kaynak": "Tirmizî, “Birr”, 55; Darimî, “Rikak”, 74"
+  "metin": "Ölülerinizin iyiliklerini anın, kötülüklerini dillendirmekten kaçının.",
+  "kaynak": "Ebû Dâvûd, \"Edeb\", 42; Tirmizî, \"Cenaiz\", 33"
  },
  "dua": {
-  "metin": "Zalimlerin baskı ve zulmünden, hâinlerin hile ve hıyanetinden, kıskançların hasedinden bizleri muhafaza eyle Allah’ım.",
+  "metin": "Bize güzel ahlakla bezenmiş bir iman, kurtuluşa erdirecek ameller, katından afiyet ve mağfiret ihsan eyle Allah’ım.",
   "kaynak": ""
  }
 };
