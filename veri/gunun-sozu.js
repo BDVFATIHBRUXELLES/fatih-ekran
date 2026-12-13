@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-12",
+ "tarih": "2026-12-13",
  "ayet": {
-  "metin": "İman edip hicret eden ve Allah yolunda mallarıyla, canlarıyla cihad eden kimselerin mertebeleri, Allah katında daha üstündür. İşte onlar, başarıya erenlerin ta kendileridir.",
-  "kaynak": "Tevbe, 9/20"
+  "metin": "Allah mü'min erkeklere ve mü'min kadınlara, ebedi olarak kalacakları, içinden ırmaklar akan cennetler ve Adn cennetlerinde çok güzel köşkler vadetti. Allah'ın rızası ise, bunların hepsinden daha büyüktür. İşte bu büyük başarıdır.",
+  "kaynak": "Tevbe, 9/72"
  },
  "hadis": {
-  "metin": "Nefsim kudret elinde olan Allah’a yemin ederim ki, ya iyiliği emir ve kötülükten men edersiniz, yahut Allah Teâla size toplumsal kargaşa (azap) verir. Sonra kurtulmak için Allah’a yalvarırsınız da duanız kabul edilmez.",
-  "kaynak": "Tirmizî, \"Fiten,9"
+  "metin": "Nerede olursan ol, Allah’a karşı sorumluluk bilinciyle yaşa! Kötülüğün peşine hemen onu yok edecek bir iyilik yap! İnsanlara güzel ahlakla muamele et!",
+  "kaynak": "Tirmizî, “Birr”, 55; Darimî, “Rikak”, 74"
  },
  "dua": {
-  "metin": "Bizleri ödeyemeyeceğimiz borçtan, taşıyamayacağımız kederden, tahammül edemeyeceğimiz acıdan muhafaza eyle Allah'ım.",
+  "metin": "Zalimlerin baskı ve zulmünden, hâinlerin hile ve hıyanetinden, kıskançların hasedinden bizleri muhafaza eyle Allah’ım.",
   "kaynak": ""
  }
 };
