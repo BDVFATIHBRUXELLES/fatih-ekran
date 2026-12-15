@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-14",
+ "tarih": "2026-12-15",
  "ayet": {
-  "metin": "O, elbette çok değerli bir Kur’an’dır. Korunmuş bir kitaptadır. Ona, ancak tertemiz olanlar dokunabilir. Âlemlerin Rabbi’nden indirilmiştir.",
-  "kaynak": "Vâkıa, 56/77-80"
+  "metin": "Şüphesiz biz, ölüleri mutlaka diriltiriz. Onların yaptıklarını ve bıraktıkları eserlerini yazarız. Biz her şeyi apaçık bir kitapta (Levh-i Mahfuz'da) bir bir kaydetmişizdir.",
+  "kaynak": "Yâsîn, 36/12"
  },
  "hadis": {
-  "metin": "Ölülerinizin iyiliklerini anın, kötülüklerini dillendirmekten kaçının.",
-  "kaynak": "Ebû Dâvûd, \"Edeb\", 42; Tirmizî, \"Cenaiz\", 33"
+  "metin": "Rahim (akrabalık), Allah’ın rahmetinin eserlerindendir. Kim bu bağı koparmazsa, Allah ona merhamet eder. Kim onu koparırsa, Allah’da ondan ihsan ve rahmetini keser.",
+  "kaynak": "Buhârî, \"Edeb\",13"
  },
  "dua": {
-  "metin": "Bize güzel ahlakla bezenmiş bir iman, kurtuluşa erdirecek ameller, katından afiyet ve mağfiret ihsan eyle Allah’ım.",
+  "metin": "Dünya ve ahretimizi ma’mur eyle. Bizleri sağlık ve âfiyette dâim eyle Allah'ım.",
   "kaynak": ""
  }
 };
