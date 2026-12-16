@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-16",
+ "tarih": "2026-12-17",
  "ayet": {
-  "metin": "O gün kimseye, hiç mi hiç zulmedilmez. Size ancak işlemekte olduğunuz şeylerin karşılığı verilir.",
-  "kaynak": "Yâsîn, 36/54"
+  "metin": "Her şeyin hükümranlığı elinde olan Allah'ın şanı yücedir! Siz yalnız O'na döndürüleceksiniz.",
+  "kaynak": "Yâsîn, 36/83"
  },
  "hadis": {
-  "metin": "Sabahın aydınlığını var eden, geceyi dinlenme vakti yapan, güneşi ve ayı hesap vasıtası yapan Allahım! Bana borçlarımı ödemeyi ihsan eyle, benden fakirliği gider, kulağımı, gözümü ve kuvvetimi Senin yolunda kullanmayı nasip eyle.",
-  "kaynak": "Malik, \"Dua\", No: 495"
+  "metin": "Sabır, musibetle karşılaştığın ilk anda tahammül edebilmektir.",
+  "kaynak": "Buhârî, “Cenâiz”, 32"
  },
  "dua": {
-  "metin": "Ecel şerbetini içeceğimiz son nefesimizde, Kelime-i şahadet getirerek, ruhumuzu teslim edebilmeyi, iman ve selim bir kalp ile huzuruna gelebilmeyi cümlemize nasip ve müyesser eyle Allah’ım.",
+  "metin": "Bizleri ağlatanlardan değil, gözyaşlarını silenlerden eyle eyle Allah’ım, bizleri yaralayanlardan değil, yaralara merhem olanlardan eyle Allah’ım.",
   "kaynak": ""
  }
 };
