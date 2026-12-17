@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-17",
+ "tarih": "2026-12-18",
  "ayet": {
-  "metin": "Her şeyin hükümranlığı elinde olan Allah'ın şanı yücedir! Siz yalnız O'na döndürüleceksiniz.",
-  "kaynak": "Yâsîn, 36/83"
+  "metin": "...İnsana bir sıkıntı dokundu mu, gerek yan üstü yatarken, gerek otururken, gerekse ayakta iken (her hâlinde bu sıkıntıdan kurtulmak için) bize dua eder. Ama biz onun bu sıkıntısını ondan kaldırdık mı, sanki kendisine dokunan bir sıkıntı için bize hiç yalvarmamış gibi geçer gider...",
+  "kaynak": "Yûnus, 10/12"
  },
  "hadis": {
-  "metin": "Sabır, musibetle karşılaştığın ilk anda tahammül edebilmektir.",
-  "kaynak": "Buhârî, “Cenâiz”, 32"
+  "metin": "Sana şüphe veren şeyi terk et, emin olduğun şeye ulaşıncaya kadar git. Zira doğruluk kalbin mutmain olmasıdır, yalan ise insanın kalbinde kuşku uyanmasıdır.",
+  "kaynak": "Tirmizî, “Kıyâme”, 61; Nesaî, “Eşribe”, 50"
  },
  "dua": {
-  "metin": "Bizleri ağlatanlardan değil, gözyaşlarını silenlerden eyle eyle Allah’ım, bizleri yaralayanlardan değil, yaralara merhem olanlardan eyle Allah’ım.",
-  "kaynak": ""
+  "metin": "Allah'ım! Alaca hastalığından, delilikten, cüzzam hastalığından ve her türlü kötü hastalıklardan Sana sığınırım.",
+  "kaynak": "Ebû Dâvûd, \"Salât\", 367"
  }
 };
