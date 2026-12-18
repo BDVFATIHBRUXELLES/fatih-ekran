@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-18",
+ "tarih": "2026-12-19",
  "ayet": {
-  "metin": "...İnsana bir sıkıntı dokundu mu, gerek yan üstü yatarken, gerek otururken, gerekse ayakta iken (her hâlinde bu sıkıntıdan kurtulmak için) bize dua eder. Ama biz onun bu sıkıntısını ondan kaldırdık mı, sanki kendisine dokunan bir sıkıntı için bize hiç yalvarmamış gibi geçer gider...",
-  "kaynak": "Yûnus, 10/12"
+  "metin": "Bu Kur’an, Allah’tan başkası tarafından ortaya konacak bir (söz) değildir. Ancak kendinden önceki (vahyin) doğrulanması ve Kitab’ın açıklanmasıdır. Onda hiçbir şüphe yoktur ve âlemlerin Rabb’inden gelmiştir.",
+  "kaynak": "Yûnus, 10/37"
  },
  "hadis": {
-  "metin": "Sana şüphe veren şeyi terk et, emin olduğun şeye ulaşıncaya kadar git. Zira doğruluk kalbin mutmain olmasıdır, yalan ise insanın kalbinde kuşku uyanmasıdır.",
-  "kaynak": "Tirmizî, “Kıyâme”, 61; Nesaî, “Eşribe”, 50"
+  "metin": "Seninle ilgisini kesenden sen ilgini kesme! Sana vermeyene sen ver! Sana kötülük edeni sen bağışla!",
+  "kaynak": "Ahmed b. Hanbel, Müsned, IV/148, 158"
  },
  "dua": {
-  "metin": "Allah'ım! Alaca hastalığından, delilikten, cüzzam hastalığından ve her türlü kötü hastalıklardan Sana sığınırım.",
-  "kaynak": "Ebû Dâvûd, \"Salât\", 367"
+  "metin": "Allah’ım! Bizi Kur’ân süsü ile süsle. Kur’ân ile bize lütfet! Kur’ân ile bizi şereflendir. Kur’ân elbisesini bize giydir. Kur’ân hürmetine bizi cennetine koy. Kur’ân hürmetine dünyadaki belalardan ve âhiret azabından bizi koru.",
+  "kaynak": ""
  }
 };
