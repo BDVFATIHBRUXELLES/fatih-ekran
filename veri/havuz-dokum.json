@@ -280,19 +280,13 @@
     "kip": "dokum",
     "durum": "tamam",
     "dahil": {
-      "adet": 20,
-      "toplam": 1455
+      "adet": 18,
+      "toplam": 1355
     },
     "haric": {
       "adet": 0
     },
     "gruplar": [
-      {
-        "ad": "DON / ••• / BAGIS - •••",
-        "yontem": "ideal",
-        "adet": 2,
-        "toplam": 100
-      },
       {
         "ad": "•••",
         "yontem": "bancontact",
@@ -320,13 +314,13 @@
     ],
     "cihaz": {
       "kip": "say",
-      "adet": 94,
-      "toplam": 7054.1,
+      "adet": 96,
+      "toplam": 7090.1,
       "cihazlar": [
         {
           "cihaz": "…ESMJ",
-          "adet": 85,
-          "toplam": 5014
+          "adet": 87,
+          "toplam": 5050
         },
         {
           "cihaz": "…Bf5J",
