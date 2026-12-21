@@ -121,6 +121,8 @@ window.FATIH_AYARLAR = {
   duyuruSuresi: 12,
   duyurular: [
     "5 Ek Bina kampanyası: tamamlanan %{yuzde}, kalan süre {gun} gün.",
+    { metin: "Çarşamba 23 Aralık akşamı çay ocağımız, hanım kardeşlerimize özel Arabaşı Gecesi için ayrılmıştır (saat 19.00).", bas: "2026-12-21", bit: "2026-12-23" },
+    { metin: "Erkek kardeşlerimize Çarşamba akşamı mescidimizde arabaşı ikramı olacaktır. Anlayışınız için teşekkür ederiz.", bas: "2026-12-21", bit: "2026-12-23" },
     "Camimiz her gün sabah 05.30'dan itibaren açıktır.",
     "Sabah namazı, güneşin doğuşundan 45 dakika önce cemaatle kılınır.",
     { metin: "Bir tuğla da sen koy. Bağış için: bxlfatih.com/bagis-yap", bit: "2026-12-31" },
