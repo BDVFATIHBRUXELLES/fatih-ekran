@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-21",
+ "tarih": "2026-12-22",
  "ayet": {
-  "metin": "Bilesiniz ki, Allah'ın dostlarına hiçbir korku yoktur. Onlar üzülmeyeceklerdir de. Onlar iman etmiş ve Allah'a karşı gelmekten sakınmış olanlardır.",
-  "kaynak": "Yûnus, 10/62-63"
+  "metin": "Şüphesiz bize kavuşacağını ummayan ve dünya hayatına razı olup onunla yetinerek tatmin olan kimseler ile âyetlerimizden gafil olanlar var ya işte onların kazanmakta oldukları günahlar yüzünden, varacakları yer ateştir.",
+  "kaynak": "Yûnus, 10/7-8"
  },
  "hadis": {
-  "metin": "Sizden kim bir kötülük görürse, eğer gücü yetiyorsa, onu eliyle değiştirsin. Buna gücü yetmiyorsa diliyle o kötülüğü değiştirsin. Buna da gücü yetmiyorsa, o zaman kalbiyle buğz etsin ki bu da imanın gerektirdiği en alt sorumluluk sınırıdır.",
-  "kaynak": ""
+  "metin": "Söz taşıyanlar (cezalarını çekmeden ya da affedilmedikçe) cennete giremez.",
+  "kaynak": "Müslim, “Îmân”, 168; Tirmizî, “Birr”,79"
  },
  "dua": {
-  "metin": "Allah'ım! İyilikleri sadece sen verirsin; kötülükleri yalnız sen giderirsin. Günahtan kaçacak güç, ibâdet edecek kuvvet ancak senin yardımınla kazanılabilir.",
-  "kaynak": "Ebû Dâvûd, \"Tıb\", 24"
+  "metin": "Allah'ım! Beni nimetlerinin ve cennetlerinin güzel kokularından mahrum etme.",
+  "kaynak": ""
  }
 };
