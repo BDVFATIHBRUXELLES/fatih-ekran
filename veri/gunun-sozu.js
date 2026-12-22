@@ -1,17 +1,13 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-22",
+ "tarih": "2026-12-23",
  "ayet": {
-  "metin": "Şüphesiz bize kavuşacağını ummayan ve dünya hayatına razı olup onunla yetinerek tatmin olan kimseler ile âyetlerimizden gafil olanlar var ya işte onların kazanmakta oldukları günahlar yüzünden, varacakları yer ateştir.",
-  "kaynak": "Yûnus, 10/7-8"
+  "metin": "Bu Kur’an, bizim indirdiğimiz mübarek bir Kitap’tır. Şu halde ona uyun ve Allah’a karşı gelmekten sakının ki size merhamet edilsin.",
+  "kaynak": "En’âm, 6/155"
  },
  "hadis": {
-  "metin": "Söz taşıyanlar (cezalarını çekmeden ya da affedilmedikçe) cennete giremez.",
-  "kaynak": "Müslim, “Îmân”, 168; Tirmizî, “Birr”,79"
- },
- "dua": {
-  "metin": "Allah'ım! Beni nimetlerinin ve cennetlerinin güzel kokularından mahrum etme.",
-  "kaynak": ""
+  "metin": "Cemaatle kılınan namaz, tek başına kılınan namazdan yirmi yedi derece daha faziletlidir.” (Buharî, “Ezân”, 30; Müslim, “Mesâcid”, 249) Allah’ım! Günahlarımızı, yaptığımız haksızlıkları, saçmalıklarımızı, bilerek ve ciddi olarak yaptıklarımızıbağışla, bunların hepsi bizde mevcuttur.",
+  "kaynak": "Hâkim, \"De’avât\",No:1916"
  }
 };
