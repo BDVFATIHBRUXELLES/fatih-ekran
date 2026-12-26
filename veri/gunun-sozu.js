@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-25",
+ "tarih": "2026-12-26",
  "ayet": {
-  "metin": "Sakın şeytan sizi yoldan çevirmesin. Çünkü o size apaçık bir düşmandır.",
-  "kaynak": "Zuhrûf, 43/62"
+  "metin": "...Ey iman eden kullarım! Rabbinize karşı gelmekten sakının. Bu dünyada iyilik yapanlar için (ahirette) bir iyilik vardır. Allah'ın yeryüzü geniştir. Sabredenlere mükafatları elbette hesapsız olarak verilir.",
+  "kaynak": "Zümer, 39/10"
  },
  "hadis": {
-  "metin": "Şüpheli şeyleri bırak, şüphe vermeyen şeylere yönel. Zira doğruluk, gönle huzur, yalan ise kuşku verir.",
-  "kaynak": "Tirmizî, “Kıyâmet”, 60"
+  "metin": "Şüphesiz, sizin kanlarınız ve mallarınız; bu gününüzün, bu ayınızın ve bu beldenizin haram olduğu gibi birbirinize haramdır.",
+  "kaynak": "Buhârî, \"İlim\", 37; \"Hacc\", 132"
  },
  "dua": {
-  "metin": "Bedenime afiyet veren, ruhumu bana iade eden ve bana kendisini zikretme imkânı veren Allah’a hamd olsun",
-  "kaynak": "Tirmizî, \"Daavât\", 20"
+  "metin": "Gönlümüzü nazargahın kıl Rabbbimiz! Gönlümüzü kıbleden ayırma! Gönlümüzü Kabe'den ayırma!",
+  "kaynak": ""
  }
 };
