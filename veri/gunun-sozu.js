@@ -1,7 +1,7 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-26",
+ "tarih": "2026-12-27",
  "ayet": {
   "metin": "...Ey iman eden kullarım! Rabbinize karşı gelmekten sakının. Bu dünyada iyilik yapanlar için (ahirette) bir iyilik vardır. Allah'ın yeryüzü geniştir. Sabredenlere mükafatları elbette hesapsız olarak verilir.",
   "kaynak": "Zümer, 39/10"
