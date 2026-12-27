@@ -3,15 +3,15 @@
 window.FATIH_GUNUN_SOZU = {
  "tarih": "2026-12-27",
  "ayet": {
-  "metin": "...Ey iman eden kullarım! Rabbinize karşı gelmekten sakının. Bu dünyada iyilik yapanlar için (ahirette) bir iyilik vardır. Allah'ın yeryüzü geniştir. Sabredenlere mükafatları elbette hesapsız olarak verilir.",
-  "kaynak": "Zümer, 39/10"
+  "metin": "(Ey Muhammed!) Biz sana Kitab’ı hakikatin ta kendisi olarak indirdik. Öyle ise sen de ihlâslı bir şekilde sadece Allah’a kulluk et.",
+  "kaynak": "Zümer, 39/2"
  },
  "hadis": {
-  "metin": "Şüphesiz, sizin kanlarınız ve mallarınız; bu gününüzün, bu ayınızın ve bu beldenizin haram olduğu gibi birbirinize haramdır.",
-  "kaynak": "Buhârî, \"İlim\", 37; \"Hacc\", 132"
+  "metin": "Üç şey kimde bulunursa, Allah onu himayesine alır ve Cennetine koyar. Bunlar: Zayıflara yumuşak davranmak, ana-babaya şefkatli olmak ve emri altında çalışanlara iyilik etmektir.",
+  "kaynak": "Tirmizî, \"Kıyame\", 48"
  },
  "dua": {
-  "metin": "Gönlümüzü nazargahın kıl Rabbbimiz! Gönlümüzü kıbleden ayırma! Gönlümüzü Kabe'den ayırma!",
+  "metin": "Ey rızıklara kefil olan Rabbimiz, işlerimizi kolaylaştır ve bereketli kıl. Helalinden kazanabilmeyi ve kazancımızı paylaşabilmeyi nasip eyle.",
   "kaynak": ""
  }
 };
