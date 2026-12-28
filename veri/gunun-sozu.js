@@ -1,7 +1,7 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-27",
+ "tarih": "2026-12-28",
  "ayet": {
   "metin": "(Ey Muhammed!) Biz sana Kitab’ı hakikatin ta kendisi olarak indirdik. Öyle ise sen de ihlâslı bir şekilde sadece Allah’a kulluk et.",
   "kaynak": "Zümer, 39/2"
