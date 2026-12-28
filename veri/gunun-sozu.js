@@ -3,15 +3,15 @@
 window.FATIH_GUNUN_SOZU = {
  "tarih": "2026-12-28",
  "ayet": {
-  "metin": "(Ey Muhammed!) Biz sana Kitab’ı hakikatin ta kendisi olarak indirdik. Öyle ise sen de ihlâslı bir şekilde sadece Allah’a kulluk et.",
-  "kaynak": "Zümer, 39/2"
+  "metin": "Allah, sözlerin en güzelini; (yani âyetleri güzellikte) birbirine benzeyen, (hüküm ve öğütleri) tekrarlanan bir kitap olarak (Kur’an’ı) indirmiştir. Rab’lerinden korkanların tenleri onun etkisiyle ürperir. Ardından tenleri ve kalpleri Allah’ın zikrine karşı yumuşar…",
+  "kaynak": "Zümer, 39/23"
  },
  "hadis": {
-  "metin": "Üç şey kimde bulunursa, Allah onu himayesine alır ve Cennetine koyar. Bunlar: Zayıflara yumuşak davranmak, ana-babaya şefkatli olmak ve emri altında çalışanlara iyilik etmektir.",
-  "kaynak": "Tirmizî, \"Kıyame\", 48"
+  "metin": "Üç şey ölenin ardından (mezara) kadar gider: Ailesi, malı ve ameli.Bunlardan ikisi döner, birisi kalır. Dönenler ailesi ve malıdır, kalan ise amelidir.",
+  "kaynak": "Buhârî, \"Rikak\", 42; Müslim, \"Zühd\", 5"
  },
  "dua": {
-  "metin": "Ey rızıklara kefil olan Rabbimiz, işlerimizi kolaylaştır ve bereketli kıl. Helalinden kazanabilmeyi ve kazancımızı paylaşabilmeyi nasip eyle.",
+  "metin": "Bizleri, dünyanın neresinde olursa olsun açların, yoksulların, mahrumların, mağdurların, zulme uğramışların haklarına dikkat kesilenlerden, onların dertleriyle dertlenenlerden, acılarına ortak olanlardan eyle Allah’ım.",
   "kaynak": ""
  }
 };
