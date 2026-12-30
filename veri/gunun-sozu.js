@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-29",
+ "tarih": "2026-12-30",
  "ayet": {
-  "metin": "...Hiç bilenlerle bilmeyenler bir olur mu?..",
-  "kaynak": "Zümer, 39/9"
+  "metin": "Allah'ın izni olmaksızın hiçbir musibet başa gelmez. Kim Allah'a inanırsa, Allah onun kalbini doğruya iletir. Allah her şeyi hakkıyla bilendir.",
+  "kaynak": "Tegâbün, 64/11"
  },
  "hadis": {
-  "metin": "Ümmetimden gerçek müflis, kıyamet günü namazla, oruçla, zekâtla gelir. Şuna sövmüş, buna iftira etmiş, bunun malını yemiş, şunun kanını dökmüş, bunu dövmüş, buna şu iyiliğinden, şuna şu iyiliğinden verilir. Eğer iyilikleri yetmeden tükenirse, borçlu oldu",
-  "kaynak": "Müslim, “Birr”, 59"
+  "metin": "Verdiği hükümlerde, ailesinin ve halkın yönetiminde adaletli davranan yöneticiler, kıyamet gününde Allah Teâlâ’nın yanında nurdan yüksek koltuklar üzerinde otururlar.",
+  "kaynak": "Müslim, \"İmâre\", 18"
  },
  "dua": {
-  "metin": "Bizleri hakka, hakikate, adalete, ahlak ve fazilete çağıranlardan, hakkı anlatanlardan, hakikati duyuranlardan, adaleti yüceltenlerden, sevgiyi yayanlardan eyle Allah’ım.",
+  "metin": "Kirlerimizden arındır, günahlarımızdan temizle bizi Allah’ım.",
   "kaynak": ""
  }
 };
