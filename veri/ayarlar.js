@@ -18,7 +18,7 @@ window.FATIH_AYARLAR = {
     (başkanın isteği 31.12.2026: havuz yeni bir tarih gelene kadar süresiz sürer).
     Bu satır silinirse de eski düzen geri gelir.
   */
-  yanSayfa: { dosya: "havuz/ekran.html?duzen=yan&v=8" },
+  yanSayfa: { dosya: "havuz/ekran.html?duzen=yan&v=9" },
 
   /* Her mekânın ekranı ayrı davranır. */
   ekranlar: {

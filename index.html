@@ -918,7 +918,9 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
       x.open("GET", "veri/havuz.json?t=" + Date.now(), true);
       x.onreadystatechange = function () {
         if (x.readyState !== 4 || x.status !== 200) return;
+        var ilk = !havuzVerisi;
         try { havuzVerisi = JSON.parse(x.responseText); } catch (e) { return; }
+        if (ilk) { duyuruSira = 0; duyuruGoster(); } /* ilk duyurudaki oran, havuz okunmadan önceki eski değerle kalmasın */
         if (aktif && aktif.tip === "kampanya") kampanyaCiz(); /* kart ekrandaysa hemen yenile */
         if (aktif && videoMu(aktif) && aktif.tam) videoBantCiz(aktif);
       };
@@ -1269,7 +1271,7 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
      Ekran, veri/surum.js dosyasına iki dakikada bir bakar. Oradaki sürüm bu sayfanınkinden
      farklıysa sayfayı yeni adresle baştan yükler; böylece tarayıcının eski kopyası kullanılmaz.
      Sayfa her değiştiğinde SURUM ve veri/surum.js birlikte artırılır. */
-  var SURUM = "36";
+  var SURUM = "37";
   el("surum-etiket").textContent = "sürüm " + SURUM;
   function surumDenetle() {
     var s = document.createElement("script");

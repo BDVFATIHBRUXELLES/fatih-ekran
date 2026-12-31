@@ -13,309 +13,167 @@
 @font-face{font-family:"FG";font-weight:700;font-style:normal;src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+0100-02AF,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
 @font-face{font-family:"FG";font-weight:700;font-style:normal;src:url(data:font/woff2;base64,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) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+2000-206F,U+20AC,U+2122}
 
-:root{--ink:#0B1F4D;--mavi:#1570EF;--sari:#FFC928;--sariYazi:#D99A00;--bg1:#EDF4FC;--bg2:#D2E3F7;--kart:rgba(255,255,255,.74);--cizgi:rgba(11,31,77,.13);--sonuk:#4A5C80;--iz:#BFD6F3;--golge:rgba(11,31,77,.24)}
-.gece{--ink:#FFFFFF;--mavi:#56A4FF;--sariYazi:#FFC928;--bg1:#0E2658;--bg2:#081A42;--kart:rgba(255,255,255,.07);--cizgi:rgba(255,255,255,.16);--sonuk:#B4C4E4;--iz:#1D4FA8;--golge:rgba(0,0,0,.5)}
-html,body{margin:0;height:100%;overflow:hidden;background:#D2E3F7}
-body{font-family:"FG","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+/* 31.12.2026: başkanın isteğiyle bxlfatih.com/havuz görünümü: mavi cami, sarıyla birlikte dolan beş bina. */
+:root{--lac:#0B1F4D;--mavi:#1763E0;--sari:#FFC21A;--buz:#EEF4FC;--gri:#4A5B7C;--cizgi:#D5E0F0;--soluk:#C9D8F2}
+html,body{margin:0;height:100%;overflow:hidden;background:#fff}
+body{font-family:"FG","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;color:var(--lac)}
+h1,p,b,ol,li,dl,dt,dd{margin:0;padding:0} ol{list-style:none} img,svg{display:block} [hidden]{display:none!important}
 #sahne{position:absolute;left:0;top:0;transform-origin:0 0}
-#p{position:relative;overflow:hidden;color:var(--ink);background:linear-gradient(160deg,var(--bg1) 0%,var(--bg2) 100%)}
-#p.tam{width:1920px;height:1080px} #p.yan{width:960px;height:850px}
-#p>*{position:absolute}
-b,h3,h4{font-weight:inherit} h3,h4,p{margin:0}
-.bc{font-family:"BC","Arial Narrow",Arial,sans-serif;font-weight:800;text-transform:uppercase}
-
-.ust{display:flex;align-items:center;gap:16px} .ust img{display:block;width:64px;height:64px}
-.ust b{display:block;font:800 34px/1 "BC",sans-serif;letter-spacing:.04em} .ust span{display:block;margin-top:5px;font:700 23px/1 "BC",sans-serif;letter-spacing:.12em;color:var(--mavi)}
-.bas{font:800 62px/1 "BC",sans-serif;letter-spacing:.005em;white-space:nowrap} .bas .m{color:var(--mavi)} .bas .s{color:var(--sariYazi)}
-
-.vit .d{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;transition:opacity .9s ease;display:flex;align-items:center;justify-content:center}
-.vit .d.on{opacity:1}
-.vit .mk img{display:block;height:100%;width:auto;max-width:100%;object-fit:contain;filter:drop-shadow(0 26px 30px var(--golge));transform:scale(1)}
-.vit .mk.on img{animation:yak 7s ease-out both} @keyframes yak{from{transform:scale(.965)}to{transform:scale(1.02)}}
-.vit .film .k{position:relative;width:100%;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#1B2B45;box-shadow:0 24px 46px var(--golge)}
-.vit .film video{display:block;width:100%;height:100%;object-fit:cover}
-.vit .film .etk{position:absolute;left:18px;top:18px;padding:7px 14px 6px;border-radius:6px;background:rgba(11,31,77,.78);color:#fff;font:700 22px/1 "BC",sans-serif;letter-spacing:.14em}
-
-.vit .film.on .etk{animation:etk 11s linear both} @keyframes etk{0%,29%{opacity:1}35%,100%{opacity:0}}
-.alt{display:flex;align-items:center;gap:22px;transition:opacity .45s ease} .alt.gec{opacity:0}
-.alt .no{flex:none;width:96px;height:96px;border-radius:50%;background:var(--sari);color:#0B1F4D;font:800 66px/96px "BC",sans-serif;text-align:center;box-shadow:inset 0 0 0 5px #0B1F4D}
-.alt .no:empty{display:none}
-.alt h3{font:800 58px/1 "BC",sans-serif;text-transform:uppercase;letter-spacing:.01em} .alt p{margin-top:9px;font:600 31px/1.15 "FG",sans-serif;color:var(--sonuk)} .alt p:empty{display:none}
-.alt .lj{display:none;margin-top:12px;gap:26px;font:700 27px/1 "FG",sans-serif;color:var(--ink)} .alt.gen .lj{display:flex}
-.alt .lj i{display:inline-block;width:24px;height:24px;margin-right:9px;border-radius:5px;vertical-align:-3px}
-.nk{display:flex;gap:9px} .nk i{width:34px;height:6px;border-radius:3px;background:var(--cizgi)} .nk i.on{background:var(--mavi)}
-
-.lblrow{position:relative;display:flex;align-items:center;gap:16px;height:44px}
-.lbl{font:700 36px/1 "BC",sans-serif;letter-spacing:.14em;color:var(--mavi);white-space:nowrap}
-.canli{display:flex;align-items:center;gap:8px;padding:6px 11px 5px;border-radius:6px;border:2px solid var(--cizgi);font:700 21px/1 "BC",sans-serif;letter-spacing:.14em}
-.canli i{width:11px;height:11px;border-radius:50%;background:#E5343B;animation:nab 1.6s ease-in-out infinite} @keyframes nab{50%{opacity:.25}}
-.flash{position:absolute;left:0;top:3px;z-index:2;padding:8px 14px 7px;border-radius:6px;background:var(--sari);color:#0B1F4D;font:800 22px/1 "BC",sans-serif;letter-spacing:.08em;white-space:nowrap;opacity:0}
-.flash.goster{animation:fl 9s ease both} @keyframes fl{0%{opacity:0;transform:translateY(8px)}5%,88%{opacity:1;transform:none}100%{opacity:0}}
-.cnt{margin-top:6px;font:800 140px/1 "BC",sans-serif;letter-spacing:-.005em;white-space:nowrap;font-variant-numeric:tabular-nums}
-.tr{margin-top:12px;height:120px;box-sizing:border-box}
-.yz{display:flex;align-items:baseline;justify-content:space-between;margin-top:10px}
-.yz .pc{font:800 50px/1 "BC",sans-serif;color:var(--sariYazi)} .yz .hd{font:700 27px/1 "BC",sans-serif;letter-spacing:.12em;color:var(--sonuk)} .yz .hd b{margin-left:10px;font:800 38px/1 "BC",sans-serif;letter-spacing:.01em;color:var(--ink)}
-.slg{margin-top:22px;font:800 33px/1 "BC",sans-serif;letter-spacing:.05em} .slg b{color:var(--sariYazi)}
-
-.st{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:2px solid var(--cizgi);box-sizing:border-box}
-.st:last-child{border-bottom:2px solid var(--cizgi)}
-.st h4{font:700 27px/1 "BC",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mavi)} .st p{margin-top:6px;font:600 20px/1.1 "FG",sans-serif;color:var(--sonuk)} .st p b{font-weight:700;color:var(--ink)}
-.st .n{font:800 56px/1 "BC",sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
-
-.cta{display:flex;align-items:center;gap:24px;overflow:hidden;box-sizing:border-box;border-radius:20px;background:#0B1F4D;color:#fff;box-shadow:0 18px 34px var(--golge)}
-.gece .cta{background:#fff;color:#0B1F4D}
-.cta .q{flex:none;padding:10px;border-radius:12px;background:#fff} .cta .q img{display:block;image-rendering:pixelated}
-.cta h4{font:800 46px/1 "BC",sans-serif;letter-spacing:.03em} .cta .u{margin-top:8px;font:800 52px/1 "BC",sans-serif;text-transform:none;letter-spacing:.005em;color:var(--sari);white-space:nowrap} .gece .cta .u{color:#1570EF}
-.cta .dn{position:relative;margin-top:12px;height:28px} .cta .dn span{position:absolute;left:0;top:0;white-space:nowrap;font:600 21.5px/28px "FG",sans-serif;opacity:0;transition:opacity .6s ease} .cta .dn span.on{opacity:.92}
+#p{position:relative;overflow:hidden;background:#fff} #p.tam{width:1920px;height:1080px} #p.yan{width:960px;height:850px}
+#p>*{position:absolute;box-sizing:border-box}
+.bc,.toplam,.olcu dd,.adres,.evler text,.binalar i{font-family:"BC","Arial Narrow",Arial,sans-serif}
+.marka{display:flex;align-items:center} .marka b{font-weight:700;line-height:1.15} .marka span{display:block;font-weight:600;color:var(--mavi)}
+h1{font-weight:700;letter-spacing:-.03em;line-height:1.04}
+.durum{background:var(--lac);color:#fff}
+.d-ust{position:relative;display:flex;justify-content:space-between;align-items:center;font-weight:600}
+.canli{display:flex;align-items:center;color:var(--soluk)} .canli i{border-radius:50%;background:#3DDC84}
+.yeni b{position:absolute;left:0;top:50%;transform:translateY(-50%);background:var(--sari);color:var(--lac);font-weight:700;white-space:nowrap;border-radius:10px;opacity:0;transition:opacity .4s}
+.durum.geldi .yeni b{opacity:1} .durum.geldi .yeni span{opacity:0} .yeni span{transition:opacity .4s}
+.toplam{font-weight:800;line-height:1;letter-spacing:-.01em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.evler{overflow:visible} .evler text{font-weight:700;font-size:27px}
+#dalga{animation:dalga 9s linear infinite} @keyframes dalga{to{transform:translateX(-120px)}}
+.olcu{display:flex;justify-content:space-between;border-top:2px solid rgba(255,255,255,.2)}
+.olcu dt{font-weight:600;color:var(--soluk);line-height:1.2} .olcu dd{font-weight:700;line-height:1.08;white-space:nowrap;font-variant-numeric:tabular-nums} .olcu .oran dd{color:var(--sari)}
+.not{display:flex;justify-content:space-between;color:var(--soluk);font-weight:600} .not b{color:#fff;font-weight:700}
+.binalar li{display:flex;align-items:center;border-top:2px solid var(--cizgi)} .binalar li:last-child{border-bottom:2px solid var(--cizgi)}
+.binalar i{flex:none;background:var(--sari);font-style:normal;font-weight:800;text-align:center} .binalar b{display:block;font-weight:700} .binalar span span{display:block;color:var(--gri);font-weight:600}
+.okut{display:flex;align-items:center;background:var(--buz)} .okut img{flex:none;background:#fff;image-rendering:pixelated;box-sizing:border-box}
+.okut b{display:block;font-weight:700;line-height:1.15} .adres{font-weight:800;color:var(--mavi);line-height:1.1;white-space:nowrap}
+.dn{position:relative} .dn span{position:absolute;left:0;top:0;white-space:nowrap;font-weight:600;color:var(--gri);opacity:0;transition:opacity .6s ease} .dn span.on{opacity:1}
+#p:not(.hazir) .durum>*{visibility:hidden}
+.durdu *{animation-play-state:paused!important}
 
 /* tam ekran 1920×1080 (sağ üst köşe ekran sisteminin saatine ayrılır: x>1150, y<190 boş) */
-.tam .ust{left:64px;top:38px} .tam .bas{left:64px;top:126px}
-.tam .vit{left:64px;top:206px;width:1066px;height:672px}
-.tam .alt{left:64px;top:896px;width:1066px;height:150px} .tam .nk{left:64px;top:1052px}
-.tam .sayac{left:1192px;top:204px;width:664px}
-.tam .satirlar{left:1192px;top:590px;width:664px} .tam .st{height:111px} .tam .st h4{font-size:32px} .tam .st p{font-size:23px} .tam .st .n{font-size:76px}
-.tam .cta{left:1192px;top:836px;width:664px;height:208px;padding:0 24px} .tam .cta .q img{width:156px;height:156px}
+.tam .marka{left:64px;top:38px} .tam .marka img{width:88px;height:88px;margin-right:18px} .tam .marka b{font-size:36px} .tam .marka span{font-size:26px}
+.tam h1{left:64px;top:158px;width:740px;font-size:84px}
+.tam .binalar{left:64px;top:362px;width:720px} .tam .binalar li{height:84px} .tam .binalar i{width:54px;height:54px;line-height:54px;font-size:38px;border-radius:12px;margin-right:22px} .tam .binalar b{font-size:30px;line-height:1.15} .tam .binalar span span{font-size:23px;line-height:1.25}
+.tam .okut{left:64px;top:814px;width:720px;height:226px;padding:0 24px;border-radius:26px} .tam .okut img{width:178px;height:178px;padding:8px;border-radius:12px;margin-right:28px} .tam .okut b{font-size:32px} .tam .adres{font-size:56px;margin-top:4px} .tam .dn{height:32px;margin-top:8px} .tam .dn span{font-size:24px;line-height:32px}
+.tam .durum{left:848px;top:204px;width:1008px;height:836px;padding:34px 48px 0;border-radius:32px}
+.tam .d-ust{height:46px;font-size:36px} .tam .canli{font-size:28px} .tam .canli i{width:16px;height:16px;margin-right:12px} .tam .yeni b{font-size:32px;padding:6px 18px}
+.tam .toplam{font-size:192px;height:188px} .tam .evler{width:912px;height:268px;margin-top:26px}
+.tam .olcu{margin-top:32px;padding-top:26px} .tam .olcu dt{font-size:29px} .tam .olcu dd{font-size:68px} .tam .not{margin-top:22px;font-size:26px}
 
 /* yarım alan 960×850 */
-.yan .ust{left:30px;top:20px;gap:11px} .yan .ust img{width:46px;height:46px} .yan .ust b{font-size:25px} .yan .ust span{margin-top:3px;font-size:17px}
-.yan .bas{left:30px;top:80px;font-size:39px}
-.yan .vit{left:30px;top:132px;width:440px;height:336px} .yan .vit .film .k{border-radius:14px} .yan .vit .film .etk{left:10px;top:10px;font-size:15px;padding:5px 9px 4px}
-.yan .alt{left:30px;top:478px;width:440px;height:96px;gap:13px} .yan .alt .no{width:60px;height:60px;font-size:42px;line-height:60px;box-shadow:inset 0 0 0 4px #0B1F4D}
-.yan .alt h3{font-size:31px} .yan .alt p{margin-top:5px;font-size:19px} .yan .alt .lj{margin-top:7px;gap:11px;font-size:15.5px} .yan .alt .lj i{width:14px;height:14px;margin-right:5px;border-radius:3px;vertical-align:-2px}
-.yan .nk{left:30px;top:578px;gap:6px} .yan .nk i{width:22px;height:4px}
-.yan .sayac{left:500px;top:132px;width:430px} .yan .lblrow{height:30px;gap:10px} .yan .lbl{font-size:25px} .yan .canli{font-size:15px;padding:4px 8px 3px;gap:6px;border-width:1.5px} .yan .canli i{width:8px;height:8px}
-.yan .flash{top:1px;font-size:17px;padding:6px 10px 5px}
-.yan .cnt{margin-top:4px;font-size:92px} .yan .tr{margin-top:9px;height:86px;border-width:2px;border-radius:9px;--akisW:11px;--dalgaH:12px}
-.yan .yz{margin-top:7px} .yan .yz .pc{font-size:35px} .yan .yz .hd{font-size:18px} .yan .yz .hd b{margin-left:7px;font-size:26px}
-.yan .slg{margin-top:12px;font-size:21.5px}
-.yan .satirlar{left:500px;top:400px;width:430px} .yan .st{height:87px} .yan .st h4{font-size:23px} .yan .st p{margin-top:5px;font-size:17px} .yan .st .n{font-size:50px}
-.yan .cta{left:30px;top:604px;width:900px;height:222px;padding:0 26px;gap:30px} .yan .cta .q img{width:170px;height:170px}
-.yan .cta h4{font-size:44px} .yan .cta .u{font-size:54px} .yan .cta .dn span{font-size:23px}
-
-
-.hv{position:relative;overflow:hidden;border:3px solid #0B1F4D;border-radius:12px;background:linear-gradient(180deg,#3E90F7 0%,#1570EF 58%,#0D56C6 100%);box-shadow:inset 0 7px 14px rgba(4,20,60,.3);--akisX:9%;--akisW:16px;--dalgaH:18px;isolation:isolate}
-.hv::after{content:"";position:absolute;left:0;right:0;top:0;height:34%;background:linear-gradient(180deg,rgba(255,255,255,.17),rgba(255,255,255,0));z-index:7;pointer-events:none}
-.hv-cz{position:absolute;right:0;width:14px;height:2px;margin-bottom:-1px;background:rgba(255,255,255,.62);z-index:6}
-.hv-agiz{position:absolute;left:var(--akisX);top:-3px;width:calc(var(--akisW) * 2.4);height:10px;transform:translateX(-50%);background:#0B1F4D;border-radius:0 0 7px 7px;z-index:8}
-.hv-akis{position:absolute;left:var(--akisX);top:0;bottom:0;width:var(--akisW);transform:translateX(-50%);overflow:hidden;background:linear-gradient(90deg,#E5A300 0%,#FFD95A 45%,#F2B200 100%);z-index:1}
-.hv-akis i{position:absolute;left:0;right:0;top:-44px;bottom:0;background:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0 24px,rgba(255,255,255,.8) 24px 31px,rgba(255,255,255,0) 31px 44px);animation:hvAkis .5s linear infinite}
-@keyframes hvAkis{to{transform:translateY(44px)}}
-.hv-su{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(180deg,#FFC928 0%,#F7B500 100%);transition:height 1.8s cubic-bezier(.2,.7,.2,1);z-index:2}
-.hv.sifir .hv-su{transition:none}
-.hv-isik,.hv-ks{position:absolute;left:0;right:0;top:0;bottom:0;overflow:hidden;pointer-events:none;z-index:0}
-.hv-isik{opacity:.34} .hv-ks{opacity:.8}
-.hv-isik i,.hv-ks i{position:absolute;top:0;bottom:0;left:0;background-repeat:repeat}
-.hv-isik i:nth-child(1),.hv-ks i:nth-child(1){width:calc(100% + 260px);background-image:url("media/5b-kostik-1.webp");background-size:260px 260px;animation:hvK1 16s linear infinite}
-.hv-isik i:nth-child(2),.hv-ks i:nth-child(2){width:calc(100% + 380px);background-image:url("media/5b-kostik-2.webp");background-size:380px 380px;animation:hvK2 23s linear infinite}
-.hv-ks i:nth-child(1){animation-duration:7s} .hv-ks i:nth-child(2){animation-duration:12s;animation-direction:reverse}
-@keyframes hvK1{from{transform:translateX(-260px)}to{transform:translateX(0)}}
-@keyframes hvK2{from{transform:translateX(0)}to{transform:translateX(-380px)}}
-.hv-akim{position:absolute;left:0;top:8px;bottom:0;width:calc(100% + 240px);background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 240 54%22%3E%3Cg stroke=%22%23FFFFFF%22 stroke-linecap=%22round%22 fill=%22none%22%3E%3Cpath d=%22M14 12 H70%22 stroke-width=%223%22 stroke-opacity=%22.7%22/%3E%3Cpath d=%22M118 28 H160%22 stroke-width=%222.5%22 stroke-opacity=%22.55%22/%3E%3Cpath d=%22M190 44 H232%22 stroke-width=%222.5%22 stroke-opacity=%22.5%22/%3E%3Cpath d=%22M60 46 H92%22 stroke-width=%222%22 stroke-opacity=%22.45%22/%3E%3C/g%3E%3C/svg%3E");background-size:240px 54px;opacity:.55;animation:hvAkim 5.5s linear infinite;z-index:1}
-@keyframes hvAkim{from{transform:translateX(-240px)}to{transform:translateX(0)}}
-.hv-d{position:absolute;left:0;height:var(--dalgaH);background-repeat:repeat-x}
-.hv-d1{top:calc(1px - var(--dalgaH));width:calc(100% + 120px);background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 20%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 12 Q30 0 60 12 T120 12 V20 H0Z%22 fill=%22%23FFC928%22/%3E%3C/svg%3E");background-size:120px 100%;animation:hvDalga1 2.6s linear infinite;z-index:2}
-.hv-d2{top:calc(-4px - var(--dalgaH));width:calc(100% + 170px);background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 170 20%22 preserveAspectRatio=%22none%22%3E%3Cpath d=%22M0 12 Q42.5 0 85 12 T170 12 V20 H0Z%22 fill=%22%23FFE7A3%22/%3E%3C/svg%3E");background-size:170px 100%;animation:hvDalga2 4.4s linear infinite;z-index:1}
-@keyframes hvDalga1{from{transform:translateX(-120px)}to{transform:translateX(0)}}
-@keyframes hvDalga2{from{transform:translateX(-170px)}to{transform:translateX(0)}}
-.hv-kopuk{position:absolute;left:var(--akisX);top:calc(var(--dalgaH) * -.45);width:calc(var(--akisW) * 2.2);height:calc(var(--akisW) * .7);margin-left:calc(var(--akisW) * -1.1);border-radius:50%;background:rgba(255,255,255,.85);z-index:3}
-.hv-hl{position:absolute;left:var(--akisX);top:calc(var(--dalgaH) * -.35);width:calc(var(--akisW) * 3.4);height:calc(var(--akisW) * 1.05);margin-left:calc(var(--akisW) * -1.7);border:2px solid rgba(255,255,255,.85);border-radius:50%;animation:hvHalka 1.5s ease-out infinite;z-index:3}
-.hv-hl2{animation-delay:-.75s}
-@keyframes hvHalka{0%{transform:scale(.35);opacity:.95}100%{transform:scale(1.7);opacity:0}}
-.hv-k{position:absolute;bottom:3px;width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.7);opacity:0;animation:hvKab 3.6s linear infinite;z-index:3}
-@keyframes hvKab{0%{transform:translateY(0);opacity:0}15%{opacity:.85}80%{opacity:.6}100%{transform:translateY(calc(12px - var(--suH, 60px)));opacity:0}}
-.hv-damla{position:absolute;left:var(--akisX);top:4px;width:calc(var(--akisW) * 1.6);height:calc(var(--akisW) * 1.6);margin-left:calc(var(--akisW) * -.8);border-radius:50%;background:radial-gradient(circle at 36% 30%,#FFF6D2 0%,#FFC928 46%,#DE9A00 100%);box-shadow:0 0 0 2px #0B1F4D;opacity:0;z-index:9}
-.hv.hv-yeni .hv-damla{animation:hvDamla .95s cubic-bezier(.55,0,1,.45) both}
-@keyframes hvDamla{0%{opacity:0;transform:translateY(-12px)}12%{opacity:1}88%{opacity:1;transform:translateY(calc(var(--bos, 40px) - 10px))}100%{opacity:0;transform:translateY(var(--bos, 40px))}}
-.hv-sicra{position:absolute;left:var(--akisX);top:calc(var(--dalgaH) * -.5);width:calc(var(--akisW) * 7);height:calc(var(--akisW) * 2.2);margin-left:calc(var(--akisW) * -3.5);border:3px solid #fff;border-radius:50%;opacity:0;z-index:4}
-.hv.hv-yeni .hv-sicra{animation:hvSicra 1.3s ease-out .85s both}
-@keyframes hvSicra{0%{transform:scale(.2);opacity:1}100%{transform:scale(1.6);opacity:0}}
-.hv-parla{position:absolute;left:0;top:calc(-1 * var(--dalgaH));bottom:0;width:30%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.55),rgba(255,255,255,0));opacity:0;z-index:4}
-.hv.hv-yeni .hv-parla{animation:hvParla 1.6s ease-out .9s both}
-@keyframes hvParla{0%{transform:translateX(-40%);opacity:1}100%{transform:translateX(360%);opacity:0}}
-.hv.hv-sabit *{animation:none!important} .hv.hv-sabit .hv-k,.hv.hv-sabit .hv-hl{display:none}
-.hv{box-sizing:border-box}
-.gir{animation:gir .7s cubic-bezier(.2,.7,.2,1) both} @keyframes gir{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-.durdu *{animation-play-state:paused!important}
-#p:not(.hazir) .cnt,#p:not(.hazir) .yz,#p:not(.hazir) .satirlar{visibility:hidden}
+.yan .marka{left:30px;top:16px} .yan .marka img{width:58px;height:58px;margin-right:13px} .yan .marka b{font-size:25px} .yan .marka span{font-size:19px}
+.yan h1{left:30px;top:84px;width:900px;font-size:54px;white-space:nowrap} .yan h1 br{display:none}
+.yan .binalar{display:none}
+.yan .durum{left:30px;top:154px;width:900px;height:502px;padding:18px 34px 0;border-radius:26px}
+.yan .d-ust{height:34px;font-size:27px} .yan .canli{font-size:22px} .yan .canli i{width:12px;height:12px;margin-right:9px} .yan .yeni b{font-size:24px;padding:4px 14px}
+.yan .toplam{font-size:130px;height:120px} .yan .evler{width:612px;height:180px;margin:6px auto 0}
+.yan .olcu{margin-top:12px;padding-top:10px} .yan .olcu dt{font-size:20px} .yan .olcu dd{font-size:46px} .yan .not{margin-top:5px;font-size:19px}
+.yan .okut{left:30px;top:670px;width:900px;height:162px;padding:0 20px;border-radius:22px} .yan .okut img{width:140px;height:140px;padding:6px;border-radius:10px;margin-right:26px} .yan .okut b{font-size:29px} .yan .adres{font-size:50px;margin-top:3px} .yan .dn{height:28px;margin-top:5px} .yan .dn span{font-size:21px;line-height:28px}
 </style></head>
 <body>
 <div id="sahne"><div id="p">
-  <div class="ust gir"><img src="../medya/logo.png" alt=""><b>BRÜKSEL FATİH CAMİİ<span>5 EK BİNA BAĞIŞ HAVUZU</span></b></div>
-  <div class="bas gir" style="animation-delay:.06s"><b class="m">MAVİ</b> BUGÜNÜMÜZ. <b class="s">SARI</b> GELECEĞİMİZ.</div>
-  <div class="vit gir" style="animation-delay:.12s" id="vit">
-    <div class="d film"><div class="k"><video id="resv" muted loop playsinline preload="auto"></video><span class="etk">GERÇEK GÖRÜNTÜ</span></div></div>
-    <div class="d mk"><img src="media/5b-maket-0.webp" alt=""></div><div class="d mk"><img src="media/5b-maket-1.webp" alt=""></div><div class="d mk"><img src="media/5b-maket-2.webp" alt=""></div><div class="d mk"><img src="media/5b-maket-3.webp" alt=""></div><div class="d mk"><img src="media/5b-maket-4.webp" alt=""></div><div class="d mk"><img src="media/5b-maket-5.webp" alt=""></div><div class="d mk"><img src="media/5b-maket-6.webp" alt=""></div>
+  <div class="marka"><img src="../medya/logo.png" alt=""><b>Brüksel Fatih Camii<span>5 Ek Bina Kampanyası</span></b></div>
+  <h1>Birlikte büyüyen <br>bir gelecek.</h1>
+  <ol class="binalar">
+    <li><i>1</i><span><b>İdari bina ve kütüphane</b><span>Lojmanlar ve bahçe</span></span></li>
+    <li><i>2</i><span><b>Hanımlar, gençler, yaşlılar</b><span>Her birine ayrı lokal</span></span></li>
+    <li><i>3</i><span><b>Eğitim</b><span>Hafta sonu eğitimleri, okul sonrası etüt</span></span></li>
+    <li><i>4</i><span><b>Gelir getiren daireler</b><span>Hizmetlerin kalıcı desteği</span></span></li>
+    <li><i>5</i><span><b>Çok amaçlı salon</b><span>Hayır çarşısı, konferans, taziye, gasilhane</span></span></li>
+  </ol>
+  <div class="durum" id="durum">
+    <div class="d-ust"><p class="yeni"><span>Havuzda toplanan</span><b>Yeni bağış · Allah razı olsun</b></p><p class="canli"><i></i>Canlı</p></div>
+    <p class="toplam"><span id="cnt"></span> €</p>
+    <svg class="evler" viewBox="0 0 700 206">
+      <defs><clipPath id="duvar"><path d="M172 66h84v130h-84zM262 66h84v130h-84zM352 66h84v130h-84zM442 66h84v130h-84zM532 66h84v130h-84z"/></clipPath></defs>
+      <g fill="#3D86F5"><path d="M10 196v-88h20c0-34 26-48 49-64 23 16 49 30 49 64h20v88z"/><path d="M77 30h4v16h-4z"/><path d="M152 196V74h-3v-6h3V44l6-24 6 24v24h3v6h-3v122z"/><path d="M79 12a10 10 0 1 0 9 14 8 8 0 1 1-9-14z"/></g>
+      <path fill="#0B1F4D" d="M65 196v-34c0-12 7-17 14-22 7 5 14 10 14 22v34zM26 176v-26c0-7 5-10 9-13 4 3 9 6 9 13v26zM114 176v-26c0-7 5-10 9-13 4 3 9 6 9 13v26z"/>
+      <g fill="#5C74A8"><path d="M172 62l42-40 42 40z"/><path d="M262 62V48h12V36h12V24h36v12h12v12h12v14z"/><path d="M352 62l12-34h60l12 34z"/><path d="M442 62c4-22 20-18 24-36h36c4 18 20 14 24 36z"/><path d="M532 62l42-40 42 40z"/></g>
+      <g clip-path="url(#duvar)"><path fill="#24396B" d="M170 60h450v140H170z"/>
+        <g id="seviye" transform="translate(0 130)"><g id="dalga"><path fill="#FFC21A" d="M160 66q30-4 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0v150H160z"/></g></g></g>
+      <path fill="#0B1F4D" fill-opacity=".5" d="M186 84h16v24h-16zM226 84h16v24h-16zM186 124h16v24h-16zM226 124h16v24h-16zM206 164h16v32h-16zM276 84h16v24h-16zM316 84h16v24h-16zM276 124h16v24h-16zM316 124h16v24h-16zM296 164h16v32h-16zM366 84h16v24h-16zM406 84h16v24h-16zM366 124h16v24h-16zM406 124h16v24h-16zM386 164h16v32h-16zM456 84h16v24h-16zM496 84h16v24h-16zM456 124h16v24h-16zM496 124h16v24h-16zM476 164h16v32h-16zM546 84h16v24h-16zM586 84h16v24h-16zM546 124h16v24h-16zM586 124h16v24h-16zM566 164h16v32h-16z"/>
+      <path stroke="#C9D8F2" stroke-width="2" d="M4 197h616M620 66h10"/><text x="636" y="75" fill="#C9D8F2">%100</text>
+      <g id="cizgi" transform="translate(0 130)"><path stroke="#FFC21A" stroke-width="3" d="M620 66h10"/><text x="636" y="75" fill="#FFC21A" id="evoran"></text></g>
+    </svg>
+    <dl class="olcu"><div class="oran"><dt>Tamamlanan</dt><dd id="oran"></dd></div><div><dt>Hedef</dt><dd id="hedef"></dd></div><div><dt>Hedefe kalan</dt><dd id="kalan"></dd></div></dl>
+    <p class="not"><span id="gunluk"></span><span id="guncel"></span></p>
   </div>
-  <div class="alt gir" style="animation-delay:.2s" id="alt"><div class="no" id="a_no"></div><div><h3 id="a_bas"></h3><p id="a_ac"></p>
-    <div class="lj"><span><i style="background:#1570EF"></i>Bugünkü camimiz</span><span><i style="background:#FFC928"></i>Alınacak 5 bina</span><span><i style="background:#6FBF73"></i>Bahçe</span></div></div></div>
-  <div class="nk" id="nk"></div>
-  <div class="sayac gir" style="animation-delay:.1s">
-    <div class="lblrow"><div class="lbl">HAVUZDA BİRİKEN</div><div class="canli"><i></i>CANLI</div><div class="flash" id="flash">YENİ BAĞIŞ · ALLAH RAZI OLSUN</div></div>
-    <div class="cnt"><span id="cnt">&nbsp;</span> €</div>
-    <div class="tr" id="b_hv"></div>
-    <div class="yz"><div class="pc" id="b_pc">%0,0</div><div class="hd">HEDEF<b id="b_hedef">4.000.000 €</b></div></div>
-  </div>
-  <div class="satirlar gir" style="animation-delay:.24s">
-    <div class="st"><div><h4>HEDEFE KALAN</h4><p>Kalan oran <b id="kalanoran">%0</b></p></div><div class="n"><span id="kalan">0</span> €</div></div>
-    <div class="st"><div><h4 id="kB_bas">HEDEF</h4><p id="kB_alt">5 ek bina için</p></div><div class="n"><span id="kB_n">4.000.000</span> €</div></div>
-  </div>
-  <div class="cta gir" style="animation-delay:.32s"><div class="q"><img src="../medya/qr-havuz.png" alt=""></div><div><h4 class="bc">TELEFONUNLA OKUT</h4><div class="u">bxlfatih.com/havuz</div>
-    <div class="dn" id="dn"><span class="on">Sen de at, havuz dolsun.</span><span>10 € · 20 € · 50 € · 100 € · 1.000 €</span><span lang="fr">Faites un don · bxlfatih.com/cagnotte</span><span lang="nl">Doe een gift · bxlfatih.com/donatiepot</span></div></div></div>
+  <div class="okut"><img src="../medya/qr-havuz.png" alt=""><div><b>Telefonunuzla okutun, bağışınızı yapın</b><p class="adres">bxlfatih.com/havuz</p>
+    <div class="dn" id="dn"><span class="on">10 € · 20 € · 50 € · 100 € · 1.000 €</span><span lang="fr">Faites un don · bxlfatih.com/cagnotte</span><span lang="nl">Doe een gift · bxlfatih.com/donatiepot</span></div></div></div>
 </div></div>
 <script>
 (function () {
   "use strict";
-
-function HavuzAkim(kap) {      /* kap: havuz olacak öğe. Döner: { seviye(yüzde, aninda), damla() } */
-  if (!kap) return { seviye: function () {}, damla: function () {} };
-  var az = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches), kab = "", zd = null, sv = 0;
-  kap.classList.add("hv"); if (az) kap.classList.add("hv-sabit");
-  [[16, -0.4, 3.6], [33, -2.1, 4.4], [49, -1.2, 3.1], [64, -3.0, 4.8], [79, -0.8, 3.9], [91, -2.6, 4.2]].forEach(function (b) { kab += '<b class="hv-k" style="left:' + b[0] + '%;animation-delay:' + b[1] + 's;animation-duration:' + b[2] + 's"></b>'; });
-  kap.insertAdjacentHTML("beforeend", '<div class="hv-isik"><i></i><i></i></div><i class="hv-cz" style="bottom:25%"></i><i class="hv-cz" style="bottom:50%"></i><i class="hv-cz" style="bottom:75%"></i><div class="hv-akis"><i></i></div>' +
-    '<div class="hv-su"><div class="hv-ks"><i></i><i></i></div><div class="hv-d hv-d2"></div><div class="hv-d hv-d1"></div><i class="hv-kopuk"></i><i class="hv-hl"></i><i class="hv-hl hv-hl2"></i><i class="hv-sicra"></i><i class="hv-parla"></i>' + kab + '</div><i class="hv-agiz"></i><i class="hv-damla"></i>');
-  var su = kap.querySelector(".hv-su");
-  function olc() { var h = kap.clientHeight; su.style.setProperty("--suH", Math.max(14, Math.round(h * sv / 100)) + "px"); kap.style.setProperty("--bos", Math.max(0, Math.round(h * (1 - sv / 100)) - 4) + "px"); }
-  window.addEventListener("resize", olc);
-  return {
-    seviye: function (p, aninda) {
-      sv = Math.max(0, Math.min(100, p)); if (aninda) kap.classList.add("sifir");
-      su.style.height = sv + "%"; olc(); if (aninda) { void su.offsetWidth; kap.classList.remove("sifir"); }
-    },
-    damla: function () {
-      if (az) return; kap.classList.remove("hv-yeni"); void kap.offsetWidth; kap.classList.add("hv-yeni");
-      if (zd) clearTimeout(zd); zd = setTimeout(function () { kap.classList.remove("hv-yeni"); }, 2700);
-    }
-  };
-}
-
-  var ARA = location.search || "";
-  var YAN = /(?:^|[?&])duzen=yan(?:&|$)/.test(ARA), GECE = /(?:^|[?&])tema=gece(?:&|$)/.test(ARA);
-  var W = YAN ? 960 : 1920, H = YAN ? 850 : 1080;
-  var VERI_ADRESI = "../veri/havuz.json", YENILEME_MS = 60000;
-  /* Kampanya süresizdir (31.12.2026): son gün ve geri sayım yok. */
-  function pazar(y, a) { var d = new Date(Date.UTC(y, a + 1, 0, 1)); return d.getTime() - d.getUTCDay() * 86400000; }      /* ayın son pazarı 01:00 UTC */
-  function brukselMs(t) { var y = new Date(t).getUTCFullYear(); return t >= pazar(y, 2) && t < pazar(y, 9) ? 7200000 : 3600000; }      /* yaz saati UTC+2, kış UTC+1 */
+  var YAN = /(?:^|[?&])duzen=yan(?:&|$)/.test(location.search || "");
+  var W = YAN ? 960 : 1920, H = YAN ? 850 : 1080, VERI_ADRESI = "../veri/havuz.json", YENILEME_MS = 60000;
   var AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
-  var GUNLER = ["Pazar", "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi"];
   function $(id) { return document.getElementById(id); }
   function iki(n) { return (n < 10 ? "0" : "") + n; }
   function fmt(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
-  function binde(o) { return Math.max(0, Math.min(1000, Math.floor(o * 1000 + 1e-9))); }            /* oran aşağı yuvarlanır */
+  function binde(o) { return Math.max(0, Math.min(1000, Math.floor(o * 1000 + 1e-7))); }      /* oran aşağı yuvarlanır */
   function yuzdeYaz(b) { return "%" + (b / 10).toFixed(1).replace(".", ","); }
-  function bugunIso(kayma) { var d = new Date(Date.now() + brukselMs(Date.now()) + (kayma || 0) * 86400000); return d.getUTCFullYear() + "-" + iki(d.getUTCMonth() + 1) + "-" + iki(d.getUTCDate()); }
-  function gunYaz(iso) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || ""); if (!m) return ""; var d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3])); return (+m[3]) + " " + AYLAR[+m[2] - 1] + " " + GUNLER[d.getUTCDay()]; }
+  function pazar(y, a) { var d = new Date(Date.UTC(y, a + 1, 0, 1)); return d.getTime() - d.getUTCDay() * 86400000; }      /* ayın son pazarı 01:00 UTC */
+  function bruksel(t) { var y = new Date(t).getUTCFullYear(); return new Date(t + (t >= pazar(y, 2) && t < pazar(y, 9) ? 7200000 : 3600000)); }      /* yaz saati UTC+2, kış UTC+1 */
+  function gunIso(kayma) { var d = bruksel(Date.now() + (kayma || 0) * 86400000); return d.getUTCFullYear() + "-" + iki(d.getUTCMonth() + 1) + "-" + iki(d.getUTCDate()); }
 
-  var havuz = HavuzAkim($("b_hv"));      /* akım havuzu: seviye bağış oranını gösterir, yeni bağışta damla düşer */
-  var p = $("p"); p.className = (YAN ? "yan" : "tam") + (GECE ? " gece" : "");
-  if (GECE) document.body.style.background = "#081A42";
-  var olcek = 1;
-  function sigdir() { var k = Math.min(window.innerWidth / W, window.innerHeight / H); if (!(k > 0)) k = 1; olcek = k;
+  var p = $("p"); p.className = YAN ? "yan" : "tam";
+  function sigdir() { var k = Math.min(window.innerWidth / W, window.innerHeight / H); if (!(k > 0)) k = 1;
     $("sahne").style.transform = "translate(" + Math.max(0, (window.innerWidth - W * k) / 2) + "px," + Math.max(0, (window.innerHeight - H * k) / 2) + "px) scale(" + k + ")"; }
   sigdir(); window.addEventListener("resize", sigdir);
 
-  /* Sahne: After Effects açılış filmi (gerçek drone görüntüsünden makete), ardından maket (genel görünüm, 1–5 numaralı binalar, bahçe). Metinler resmî afişten ve onaylı 3D filmden. */
-  var SAHNE = [
-    { film: 1, ms: 11000, bas: "5 ek bina · 5 hizmet alanı", ac: "Bina bina gezelim: içinde ne olacak?" },
-    { ms: 5500, bas: "Hepsi camiye bitişik ve bağlantılı", gen: 1 },
-    { ms: 4600, no: "1", bas: "İdari bina ve kütüphane", ac: "Lojmanlar ve bahçe" },
-    { ms: 4600, no: "2", bas: "Hanımlar, gençler, yaşlılar", ac: "Her birine ayrı lokal" },
-    { ms: 4600, no: "3", bas: "Eğitim", ac: "Hafta sonu eğitimleri, okul sonrası etüt" },
-    { ms: 4600, no: "4", bas: "Gelir getiren daireler", ac: "Hizmetlerin kalıcı desteği" },
-    { ms: 4600, no: "5", bas: "Çok amaçlı salon", ac: "Hayır çarşısı, konferans, taziye, gasilhane" },
-    { ms: 4200, bas: "Binaların arasında bir bahçe" }
-  ];
-  var vid = $("resv"), ds = $("vit").querySelectorAll(".d"), alt = $("alt"), nk = $("nk"), sNo = -1, sZ = null, sZ2 = null, filmIzin = true, donuyor = false, i;
-  if (vid) { vid.poster = YAN ? "media/5b-film-tel.jpg" : "media/5b-film-ekran.jpg"; vid.src = YAN ? "media/5b-film-tel.mp4" : "media/5b-film-ekran.mp4"; }
-  for (i = 0; i < SAHNE.length; i++) nk.appendChild(document.createElement("i"));
-  function filmOynat(o) { if (!vid) return; try { if (o) { if (vid.readyState >= 1) vid.currentTime = 0; var q = vid.play(); if (q && q.catch) q.catch(function () {}); } else vid.pause(); } catch (e) {} }
-  function altYaz(s) { $("a_no").textContent = s.no || ""; $("a_bas").textContent = s.bas; $("a_ac").textContent = s.ac || ""; alt.className = alt.className.replace(/ ?gen/g, "") + (s.gen ? " gen" : ""); }
-  function sahne(n) {
-    n = ((n % SAHNE.length) + SAHNE.length) % SAHNE.length; if (SAHNE[n].film && !filmIzin) n = (n + 1) % SAHNE.length;
-    var s = SAHNE[n], j; sNo = n;
-    for (j = 0; j < ds.length; j++) ds[j].className = ds[j].className.replace(/ ?on/g, "") + (j === n ? " on" : "");
-    for (j = 0; j < nk.children.length; j++) nk.children[j].className = j === n ? "on" : "";
-    filmOynat(!!s.film);
-    alt.classList.add("gec"); if (sZ2) clearTimeout(sZ2);
-    sZ2 = setTimeout(function () { altYaz(s); alt.classList.remove("gec"); }, 380);
-    if (sZ) clearTimeout(sZ); if (donuyor) sZ = setTimeout(function () { sahne(sNo + 1); }, s.ms);
-  }
-  function donguBaslat(n) { donuyor = true; sahne(n || 0); }
-  function donguDur() { donuyor = false; if (sZ) clearTimeout(sZ); sZ = null; filmOynat(false); }
-  altYaz(SAHNE[0]);
-
-  /* alttaki dönen satır: Türkçe söz ve tutarlar, ardından Fransızca ve Flemenkçe sayfanın adresi */
+  /* alttaki dönen satır: tutarlar, ardından Fransızca ve Flemenkçe sayfanın adresi */
   var dn = $("dn").children, dnNo = 0;
   setInterval(function () { dn[dnNo].className = ""; dnNo = (dnNo + 1) % dn.length; dn[dnNo].className = "on"; }, 9000);
 
-  var durum = null, gosterilen = 0, sayac = 0;
-  function sayiYaz(v) { gosterilen = v; $("cnt").textContent = fmt(v); }
-  function say(nereden, nereye, ms) {      /* büyük rakam eskisinden yenisine sayarak gelir */
-    var kimlik = ++sayac, bas = null;
-    if (!window.requestAnimationFrame || ms <= 0) { sayiYaz(nereye); return; }
-    function adim(t) { if (kimlik !== sayac) return; if (bas === null) bas = t; var o = Math.min(1, (t - bas) / ms), e = 1 - Math.pow(1 - o, 3);
-      sayiYaz(nereden + (nereye - nereden) * e); if (o < 1) window.requestAnimationFrame(adim); else sayiYaz(nereye); }
-    window.requestAnimationFrame(adim);
+  var durum = null, goster = { tutar: 0, oran: 0 }, kimlik = 0, geldiZ = null;
+  function ciz(tutar, oran) {      /* oran 0..1: beş binadaki sarı seviye */
+    goster.tutar = tutar; goster.oran = oran; $("cnt").textContent = fmt(tutar);
+    var y = 130 * (1 - Math.max(0, Math.min(1, oran)));
+    $("seviye").setAttribute("transform", "translate(0 " + y.toFixed(2) + ")");
+    $("cizgi").setAttribute("transform", "translate(0 " + Math.min(130, Math.max(30, y)).toFixed(2) + ")");      /* %100 yazısının üstüne binmesin */
   }
-  function cubuk() { var o = durum.toplam / durum.hedef; if (o > 1) o = 1; if (o < 0) o = 0;
-    havuz.seviye(o * 100); $("b_pc").textContent = yuzdeYaz(binde(durum.toplam / durum.hedef)); }
-  function giris() {      /* bölümler sırayla belirir, çubuk sıfırdan dolar, rakam başlangıç tutarından bugüne sayar */
-    var es = document.querySelectorAll(".gir"), k;
-    for (k = 0; k < es.length; k++) { es[k].classList.remove("gir"); void es[k].offsetWidth; es[k].classList.add("gir"); }
-    if (!durum) return;
-    havuz.seviye(0, true);
-    cubuk(); say(Math.min(durum.baslangic, durum.toplam), durum.toplam, 1600);
+  function ilerle(t1, o1, ms) {
+    var no = ++kimlik, t0 = goster.tutar, o0 = goster.oran, bas = null;
+    if (!window.requestAnimationFrame) { ciz(t1, o1); return; }
+    window.requestAnimationFrame(function adim(t) { if (no !== kimlik) return; if (bas === null) bas = t;
+      var k = Math.min(1, (t - bas) / ms), e = 1 - Math.pow(1 - k, 3); ciz(t0 + (t1 - t0) * e, o0 + (o1 - o0) * e);
+      if (k < 1) window.requestAnimationFrame(adim); else ciz(t1, o1); });
   }
-  function yaziGen(e) { var r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect().width / olcek; }
-  function sigdirYazi() {      /* büyük tutar yerine sığmazsa yazı küçülür */
-    var e = document.querySelector(".cnt"), yer, gen; e.style.fontSize = ""; yer = e.parentNode.clientWidth; gen = yaziGen(e);
-    if (gen > yer && yer > 0) e.style.fontSize = (parseFloat(getComputedStyle(e).fontSize) * yer / gen * .985) + "px";
-  }
-  function kartlar() {
-    var d = durum, kalan = Math.max(0, d.hedef - d.toplam), g = d.gun, bugun = bugunIso(0), dun = bugunIso(-1), bas = "HEDEF", sayi = fmt(d.hedef), at = "5 ek bina için";
-    $("kalan").textContent = fmt(kalan); $("kalanoran").textContent = yuzdeYaz(1000 - binde(d.toplam / d.hedef)); $("b_hedef").textContent = fmt(d.hedef) + " €";
-    /* gün satırı: bugün bağış varsa "bugün gelen", yoksa dünün toplamı; gün verisi yoksa hedef */
+  function giris() { if (!durum) return; ciz(Math.min(durum.baslangic, durum.toplam), 0); ilerle(durum.toplam, durum.toplam / durum.hedef, 1800); }      /* binalar boştan bugünkü seviyeye dolar */
+  function yazilar() {
+    var d = durum, b = binde(d.toplam / d.hedef), g = d.gun, bugun = gunIso(0), dun = gunIso(-1), ad = "", gelen = 0, e = $("gunluk"), z;
+    $("oran").textContent = $("evoran").textContent = yuzdeYaz(b); $("hedef").textContent = fmt(d.hedef) + " €"; $("kalan").textContent = fmt(Math.max(0, d.hedef - d.toplam)) + " €";
+    /* bugün bağış varsa "Bugün gelen", yoksa dünün toplamı; gün verisi yoksa boş */
     if (g && typeof g.basi === "number") {
-      if (g.tarih === bugun && d.toplam - g.basi > 0) { bas = "BUGÜN GELEN"; sayi = "+" + fmt(d.toplam - g.basi); at = gunYaz(bugun); }
-      else if (g.tarih === bugun && g.dun && g.dun.tarih === dun && g.dun.gelen > 0) { bas = "DÜN GELEN"; sayi = "+" + fmt(g.dun.gelen); at = gunYaz(dun); }
-      else if (g.tarih === dun && d.toplam - g.basi > 0) { bas = "DÜN GELEN"; sayi = "+" + fmt(d.toplam - g.basi); at = gunYaz(dun); }
+      if (g.tarih === bugun && d.toplam - g.basi > 0) { ad = "Bugün gelen"; gelen = d.toplam - g.basi; }
+      else if (g.tarih === bugun && g.dun && g.dun.tarih === dun && g.dun.gelen > 0) { ad = "Dün gelen"; gelen = g.dun.gelen; }
+      else if (g.tarih === dun && d.toplam - g.basi > 0) { ad = "Dün gelen"; gelen = d.toplam - g.basi; }
     }
-    $("kB_bas").textContent = bas; $("kB_n").textContent = sayi; $("kB_alt").textContent = at;
-    sigdirYazi();
+    e.textContent = gelen ? ad + " " : ""; if (gelen) { z = document.createElement("b"); z.textContent = "+" + fmt(gelen) + " €"; e.appendChild(z); }
+    z = d.guncelleme ? Date.parse(d.guncelleme) : NaN;
+    if (isNaN(z)) $("guncel").textContent = ""; else { z = bruksel(z); $("guncel").textContent = "Son güncelleme: " + z.getUTCDate() + " " + AYLAR[z.getUTCMonth()] + " " + iki(z.getUTCHours()) + ":" + iki(z.getUTCMinutes()); }
   }
-  function kutla() { var f = $("flash"); f.classList.remove("goster"); void f.offsetWidth; f.classList.add("goster"); havuz.damla(); }      /* yeni bağış: rozet belirir. İsim ve tutar gösterilmez. */
+  function kutla() { var k = $("durum"); k.classList.add("geldi"); if (geldiZ) clearTimeout(geldiZ); geldiZ = setTimeout(function () { k.classList.remove("geldi"); }, 9000); }      /* isim ve tutar gösterilmez */
   function uygula(d) {
     if (!d || typeof d.toplam !== "number" || !(d.toplam >= 0)) return;
-    var yeni = { toplam: d.toplam, hedef: (typeof d.hedef === "number" && d.hedef > 0) ? d.hedef : 4000000, baslangic: (typeof d.baslangic === "number" && d.baslangic >= 0) ? d.baslangic : 0, gun: d.gun || null };
-    var onceki = durum; durum = yeni;
-    if (!onceki) { sayiYaz(yeni.toplam); kartlar(); p.classList.add("hazir"); giris(); return; }
-    cubuk(); kartlar();
-    if (Math.round(yeni.toplam) !== Math.round(onceki.toplam)) say(gosterilen, yeni.toplam, 1400);
-    if (yeni.toplam > onceki.toplam) kutla();
+    var onceki = durum;
+    durum = { toplam: d.toplam, hedef: (typeof d.hedef === "number" && d.hedef > 0) ? d.hedef : 4000000, baslangic: (typeof d.baslangic === "number" && d.baslangic >= 0) ? d.baslangic : 0, gun: d.gun || null, guncelleme: d.guncelleme };
+    yazilar();
+    if (!onceki) { p.classList.add("hazir"); giris(); return; }
+    if (durum.toplam !== onceki.toplam || durum.hedef !== onceki.hedef) ilerle(durum.toplam, durum.toplam / durum.hedef, 1800);
+    if (durum.toplam > onceki.toplam) kutla();
   }
   function cek() {
     try { var x = new XMLHttpRequest(); x.open("GET", VERI_ADRESI + "?t=" + Date.now(), true);
       x.onreadystatechange = function () { if (x.readyState !== 4) return; if (x.status >= 200 && x.status < 300) { try { uygula(JSON.parse(x.responseText)); } catch (e) {} } };
       x.send(); } catch (e) {}
   }
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (durum) sigdirYazi(); });
   cek(); setInterval(cek, YENILEME_MS);
-  setInterval(function () { if (!durum) cek(); }, 10000);      /* ilk veri gelene kadar on saniyede bir yeniden dener */
-  setInterval(function () { if (durum) kartlar(); }, 1000);
+  setInterval(function () { if (!durum) cek(); else yazilar(); }, 10000);      /* ilk veri gelene kadar yeniden dener; gün değişimini de yakalar */
 
-  /* Ekran sistemi (üst sayfa) sayfanın görünür olup olmadığını { fatihEkran: "video", oynat: true/false } iletisiyle bildirir.
-     Tam ekranda: görünür olunca giriş hareketi ve sahne baştan başlar, gizliyken her şey durur.
-     Yarım alanda: sayfa hep görünür; solda başka video oynarken yalnız gerçek görüntü atlanır (televizyon aynı anda tek video çözer), maket dönmeye devam eder. */
+  /* Ekran sistemi (üst sayfa) görünürlüğü { fatihEkran: "video", oynat: true/false } iletisiyle bildirir.
+     Tam ekranda görünür olunca binalar yeniden dolar, gizliyken hareket durur. Yarım alan hep görünürdür, hareketi sürer. */
   var gorunur = null;
   window.addEventListener("message", function (e) {
     var d = e.data; if (!d || d.fatihEkran !== "video") return;
     var o = !!d.oynat; if (o === gorunur) return; gorunur = o;
-    if (YAN) { filmIzin = o; if (o) { p.classList.remove("durdu"); if (durum) giris(); cek(); donguBaslat(0); } else if (sNo >= 0 && SAHNE[sNo].film) sahne(sNo + 1); else if (!donuyor) donguBaslat(1); return; }
-    if (o) { p.classList.remove("durdu"); if (durum) giris(); cek(); donguBaslat(0); }
-    else { p.classList.add("durdu"); donguDur(); }
+    if (YAN) { if (o) cek(); return; }
+    if (o) { p.classList.remove("durdu"); giris(); cek(); } else p.classList.add("durdu");
   });
-  var cercevede = false; try { cercevede = !!(window.parent && window.parent !== window); } catch (e) { cercevede = true; }
-  if (cercevede) { try { window.parent.postMessage({ fatihEkran: "hazir" }, "*"); } catch (e) {} if (YAN) { filmIzin = false; donguBaslat(1); } else sahne(1); }
-  else donguBaslat(0);      /* tek başına açıldığında sahne hemen döner */
+  try { if (window.parent && window.parent !== window) window.parent.postMessage({ fatihEkran: "hazir" }, "*"); } catch (e) {}
 })();
 </script>
 </body></html>
