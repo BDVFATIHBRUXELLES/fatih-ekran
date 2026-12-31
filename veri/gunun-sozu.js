@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2026-12-30",
+ "tarih": "2026-12-31",
  "ayet": {
-  "metin": "Allah'ın izni olmaksızın hiçbir musibet başa gelmez. Kim Allah'a inanırsa, Allah onun kalbini doğruya iletir. Allah her şeyi hakkıyla bilendir.",
-  "kaynak": "Tegâbün, 64/11"
+  "metin": "Allah'a itaat edin, peygambere de itaat edin. Eğer yüz çevirirseniz, bilin ki elçimize düşen sadece apaçık bir tebliğdir.",
+  "kaynak": "Tegâbün, 64/12"
  },
  "hadis": {
-  "metin": "Verdiği hükümlerde, ailesinin ve halkın yönetiminde adaletli davranan yöneticiler, kıyamet gününde Allah Teâlâ’nın yanında nurdan yüksek koltuklar üzerinde otururlar.",
-  "kaynak": "Müslim, \"İmâre\", 18"
+  "metin": "Vücutta bir et parçası vardır. O sağlamsa, bütün vücut sağlam olur; o bozulursa bütün vücut bozulur. İyi bilin ki, işte o et parçası kalptir.",
+  "kaynak": "Buharî, “İman”, 39"
  },
  "dua": {
-  "metin": "Kirlerimizden arındır, günahlarımızdan temizle bizi Allah’ım.",
+  "metin": "Bizlere hayırlı işler, helâl ve bereketli kazançlar nasip eyle Allah'ım.",
   "kaynak": ""
  }
 };
