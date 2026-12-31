@@ -9,7 +9,7 @@
 #
 # Not: Odoo QWeb sabit metni kaçışsız basar (&lt; → <). Bu yüzden XML'e çevirirken script ve style içerikleri
 # XML kaçışlı yazılır, Odoo bunları olduğu gibi tarayıcıya verir.
-import os, sys, json
+import os, re, sys, json
 import html5lib
 from lxml import etree
 
@@ -69,30 +69,13 @@ def degistir(s, eski, yeni, adet=1):
 
 def uret(dosya, dil, yol):
     s = open(os.path.join(KOK, "havuz", dosya), encoding="utf-8").read()
-    # medya
-    for ad in EK:
-        if ad.startswith("paylasim"):
-            # 28.11.2026: bağlantı kapağı (og:image) GitHub'daki görselden gelir; onu sayaç işi toplamla birlikte
-            # yeniden çizer (araclar/kapak-ciz.mjs). Odoo'daki 3423–3425 ekleri eski paylaşımlar için durur.
-            continue
-        s = s.replace(GH_MEDYA + ad, url(ad, mutlak=True))
-    s = degistir(s, 'src="media/drone.mp4"', 'src="%s"' % url("drone.mp4"))
-    s = degistir(s, 'poster="media/kusbakisi.jpg"', 'poster="%s"' % url("kusbakisi.jpg"))
-    s = degistir(s, 'src="media/logo.png"', 'src="%s"' % url("logo.png"))   # 11.12.2026: beyaz logo yerine renkli logo
-    s = degistir(s, 'poster="media/5b-film-tel.jpg"', 'poster="%s"' % url("5b-film-tel.jpg"))
-    for ad in ("5b-film-tel.mp4", "5b-film-tel.jpg", "5b-film-masa.mp4", "5b-film-masa.jpg"):
-        s = degistir(s, '"media/%s"' % ad, '"%s"' % url(ad))   # sayfa betiğindeki film adresleri
-    for n in range(7):      # maket kareleri: genel görünüm iki resimde ve kartta, binalar ve bahçe düğmelerde
-        s = degistir(s, '"media/5b-maket-%d.webp"' % n, '"%s"' % url("5b-maket-%d.webp" % n), 3 if n == 0 else 1)
-    for ad in ("5b-kostik-1.webp", "5b-kostik-2.webp"):      # 12.12.2026: akım havuzu, su içi ışık desenleri (CSS içinde)
-        s = degistir(s, '"media/%s"' % ad, '"%s"' % url(ad))
-    s = degistir(s, 'src="media/qr-sayfa.png"', 'src="%s"' % url("qr-sayfa.png"))
-    s = degistir(s, 'src="media/qr-10.png"', 'src="%s"' % url("qr-10.png"))
-    s = degistir(s, '"media/drone-ekran.mp4"', '"%s"' % url("drone-ekran.mp4"))
+    # medya: sayfadaki bütün "media/..." adresleri Odoo eklerine çevrilir. Bağlantı kapağı (og:image) bilerek GitHub'da
+    # kalır, onu sayaç işi toplamla birlikte yeniden çizer (araclar/kapak-ciz.mjs).
     s = degistir(s, 'img.src = "media/qr-" + a + ".png";', "img.src = QR_URL[a];")
-    kalan = s.replace("/web/content/", "")
+    s = re.sub(r'"media/([\w.-]+)"', lambda m: '"%s"' % url(m.group(1)), s)
+    kalan = s
     for ad in ("paylasim.jpg", "paylasim-fr.jpg", "paylasim-nl.jpg"):
-        kalan = kalan.replace(GH_MEDYA + ad, "")  # bağlantı kapağı bilerek GitHub adresinde kalır
+        kalan = kalan.replace(GH_MEDYA + ad, "")
     if "media/" in kalan:
         sys.exit("çevrilmemiş medya adresi kaldı: " + dosya)
     # dil düğmeleri
