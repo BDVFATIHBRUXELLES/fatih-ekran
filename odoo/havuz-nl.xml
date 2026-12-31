@@ -244,19 +244,19 @@ html.ekran.yarim .okut b { font-size: 1.9rem; } html.ekran.yarim .okut .adres { 
     <div class="durum" id="durum">
       <div class="d-ust"><p class="yeni"><span>Al samen in de pot</span><b aria-hidden="true">Nieuwe gift · Moge Allah u belonen</b></p><p class="canli" id="canli" hidden=""><i/>Live</p></div>
       <p class="toplam" id="toplam"> </p>
-      <ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" class="evler" viewBox="0 0 700 206" role="img" aria-labelledby="ev-ad"><ns0:title id="ev-ad">Onze moskee vandaag in het blauw, het doel van vijf gebouwen in het geel. Het gele niveau toont welk deel van het doel bereikt is.</ns0:title>
-        <ns0:defs><ns0:clipPath id="duvar"><ns0:path d="M172 66h84v130h-84zM262 66h84v130h-84zM352 66h84v130h-84zM442 66h84v130h-84zM532 66h84v130h-84z"/></ns0:clipPath></ns0:defs>
-        <ns0:g fill="#3D86F5"><ns0:path d="M10 196v-88h20c0-34 26-48 49-64 23 16 49 30 49 64h20v88z"/><ns0:path d="M77 30h4v16h-4z"/><ns0:path d="M152 196V74h-3v-6h3V44l6-24 6 24v24h3v6h-3v122z"/><ns0:path d="M79 12a10 10 0 1 0 9 14 8 8 0 1 1-9-14z"/></ns0:g>
-        <ns0:path fill="#0B1F4D" d="M65 196v-34c0-12 7-17 14-22 7 5 14 10 14 22v34zM26 176v-26c0-7 5-10 9-13 4 3 9 6 9 13v26zM114 176v-26c0-7 5-10 9-13 4 3 9 6 9 13v26z"/>
-        <ns0:g fill="#5C74A8"><ns0:path d="M172 62l42-40 42 40z"/><ns0:path d="M262 62V48h12V36h12V24h36v12h12v12h12v14z"/><ns0:path d="M352 62l12-34h60l12 34z"/><ns0:path d="M442 62c4-22 20-18 24-36h36c4 18 20 14 24 36z"/><ns0:path d="M532 62l42-40 42 40z"/></ns0:g>
-        <ns0:g clip-path="url(#duvar)"><ns0:path fill="#24396B" d="M170 60h450v140H170z"/>
-          <ns0:g id="seviye" transform="translate(0 0)" style="transform:translateY(130px)"><ns0:g id="dalga"><ns0:path fill="#FFC21A" d="M160 66q30-4 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0v150H160z"/></ns0:g></ns0:g>
-        </ns0:g>
-        <ns0:path fill="#0B1F4D" fill-opacity=".5" d="M186 84h16v24h-16zM226 84h16v24h-16zM186 124h16v24h-16zM226 124h16v24h-16zM206 164h16v32h-16zM276 84h16v24h-16zM316 84h16v24h-16zM276 124h16v24h-16zM316 124h16v24h-16zM296 164h16v32h-16zM366 84h16v24h-16zM406 84h16v24h-16zM366 124h16v24h-16zM406 124h16v24h-16zM386 164h16v32h-16zM456 84h16v24h-16zM496 84h16v24h-16zM456 124h16v24h-16zM496 124h16v24h-16zM476 164h16v32h-16zM546 84h16v24h-16zM586 84h16v24h-16zM546 124h16v24h-16zM586 124h16v24h-16zM566 164h16v32h-16z"/>
-        <ns0:path stroke="#C9D8F2" stroke-width="2" d="M4 197h616M620 66h10"/>
-        <ns0:text x="636" y="70" fill="#C9D8F2" id="ev-yuz"/>
-        <ns0:g id="ev-cizgi" style="transform:translateY(130px)" visibility="hidden"><ns0:path stroke="#FFC21A" stroke-width="3" d="M620 66h10"/><ns0:text x="636" y="75" fill="#FFC21A" id="ev-oran"/></ns0:g>
-      </ns0:svg>
+      <svg xmlns="http://www.w3.org/2000/svg" class="evler" viewBox="0 0 700 206" role="img" aria-labelledby="ev-ad"><title id="ev-ad">Onze moskee vandaag in het blauw, het doel van vijf gebouwen in het geel. Het gele niveau toont welk deel van het doel bereikt is.</title>
+        <defs><clipPath id="duvar"><path d="M172 66h84v130h-84zM262 66h84v130h-84zM352 66h84v130h-84zM442 66h84v130h-84zM532 66h84v130h-84z"/></clipPath></defs>
+        <g fill="#3D86F5"><path d="M10 196v-88h20c0-34 26-48 49-64 23 16 49 30 49 64h20v88z"/><path d="M77 30h4v16h-4z"/><path d="M152 196V74h-3v-6h3V44l6-24 6 24v24h3v6h-3v122z"/><path d="M79 12a10 10 0 1 0 9 14 8 8 0 1 1-9-14z"/></g>
+        <path fill="#0B1F4D" d="M65 196v-34c0-12 7-17 14-22 7 5 14 10 14 22v34zM26 176v-26c0-7 5-10 9-13 4 3 9 6 9 13v26zM114 176v-26c0-7 5-10 9-13 4 3 9 6 9 13v26z"/>
+        <g fill="#5C74A8"><path d="M172 62l42-40 42 40z"/><path d="M262 62V48h12V36h12V24h36v12h12v12h12v14z"/><path d="M352 62l12-34h60l12 34z"/><path d="M442 62c4-22 20-18 24-36h36c4 18 20 14 24 36z"/><path d="M532 62l42-40 42 40z"/></g>
+        <g clip-path="url(#duvar)"><path fill="#24396B" d="M170 60h450v140H170z"/>
+          <g id="seviye" transform="translate(0 0)" style="transform:translateY(130px)"><g id="dalga"><path fill="#FFC21A" d="M160 66q30-4 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0v150H160z"/></g></g>
+        </g>
+        <path fill="#0B1F4D" fill-opacity=".5" d="M186 84h16v24h-16zM226 84h16v24h-16zM186 124h16v24h-16zM226 124h16v24h-16zM206 164h16v32h-16zM276 84h16v24h-16zM316 84h16v24h-16zM276 124h16v24h-16zM316 124h16v24h-16zM296 164h16v32h-16zM366 84h16v24h-16zM406 84h16v24h-16zM366 124h16v24h-16zM406 124h16v24h-16zM386 164h16v32h-16zM456 84h16v24h-16zM496 84h16v24h-16zM456 124h16v24h-16zM496 124h16v24h-16zM476 164h16v32h-16zM546 84h16v24h-16zM586 84h16v24h-16zM546 124h16v24h-16zM586 124h16v24h-16zM566 164h16v32h-16z"/>
+        <path stroke="#C9D8F2" stroke-width="2" d="M4 197h616M620 66h10"/>
+        <text x="636" y="70" fill="#C9D8F2" id="ev-yuz"/>
+        <g id="ev-cizgi" style="transform:translateY(130px)" visibility="hidden"><path stroke="#FFC21A" stroke-width="3" d="M620 66h10"/><text x="636" y="75" fill="#FFC21A" id="ev-oran"/></g>
+      </svg>
       <dl class="olcu">
         <div class="oran"><dt>Bereikt</dt><dd id="oran"> </dd></div>
         <div><dt>Doel</dt><dd id="hedef"> </dd></div>

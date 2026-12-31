@@ -103,6 +103,14 @@ def uret(dosya, dil, yol):
     kok = html5lib.parse(s, treebuilder="lxml", namespaceHTMLElements=False)
     html = kok.getroot()
     govde = etree.tostring(html, encoding="unicode", method="xml")
+    # html5lib SVG öğelerini ad alanı önekiyle yazar (ns0:svg), tarayıcı HTML içinde bunları tanımaz: önek kaldırılır
+    onek = re.search(r'xmlns:(\w+)="http://www.w3.org/2000/svg"', govde)
+    if onek:
+        o = onek.group(1)
+        govde = govde.replace('xmlns:%s="http://www.w3.org/2000/svg"' % o, 'xmlns="http://www.w3.org/2000/svg"')
+        govde = re.sub(r'<(/?)%s:' % o, r'<\1', govde)
+    if re.search(r'</?\w+:\w', govde):
+        sys.exit("önekli öğe kaldı: " + dosya)
     if "<t " in govde or "<t>" in govde or ' t-' in govde:
         sys.exit("QWeb ile çakışan öğe ya da öznitelik var: " + dosya)
     xml = '<t t-name="website.havuz_odoo_%s">&lt;!DOCTYPE html&gt;\n%s</t>\n' % (dil, govde)
