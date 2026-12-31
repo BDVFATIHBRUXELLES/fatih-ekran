@@ -611,11 +611,11 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
   <div class="grup"><span class="baslik">Bu çubuk televizyonda görünmez.</span></div>
 </div>
 
-<script src="veri/ayarlar.js" onerror="void 0"></script>
-<script src="veri/vakitler.js" onerror="void 0"></script>
-<script src="veri/kampanya.js" onerror="void 0"></script>
-<script src="veri/gunun-sozu.js" onerror="void 0"></script>
-<script src="veri/playlist.js" onerror="void 0"></script>
+<script src="veri/ayarlar.js?v=38" onerror="void 0"></script>
+<script src="veri/vakitler.js?v=38" onerror="void 0"></script>
+<script src="veri/kampanya.js?v=38" onerror="void 0"></script>
+<script src="veri/gunun-sozu.js?v=38" onerror="void 0"></script>
+<script src="veri/playlist.js?v=38" onerror="void 0"></script>
 <script>
 (function () {
   "use strict";
@@ -1270,8 +1270,9 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
   /* ---------- Kendiliğinden güncelleme ----------
      Ekran, veri/surum.js dosyasına iki dakikada bir bakar. Oradaki sürüm bu sayfanınkinden
      farklıysa sayfayı yeni adresle baştan yükler; böylece tarayıcının eski kopyası kullanılmaz.
-     Sayfa her değiştiğinde SURUM ve veri/surum.js birlikte artırılır. */
-  var SURUM = "37";
+     Sayfa her değiştiğinde SURUM ve veri/surum.js birlikte artırılır.
+     Üstteki veri/*.js?v= numaraları da aynı sayıya getirilir; yoksa televizyon eski ayarı kullanır. */
+  var SURUM = "38";
   el("surum-etiket").textContent = "sürüm " + SURUM;
   function surumDenetle() {
     var s = document.createElement("script");

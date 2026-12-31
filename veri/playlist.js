@@ -30,7 +30,7 @@
 /* 31.12.2026: havuz ve 5 Ek Bina içerikleri süresiz. Tren videosu (medya/FATIH_TrenPeronda_EKRAN.mp4) içinde
    "Son gün 31 Aralık" yazdığı için listeden çıkarıldı; külliye videosunun tarihli bölümü kesildi. */
 window.FATIH_PLAYLIST = [
-  { tip: "sayfa", dosya: "havuz/ekran.html?duzen=tam&v=9", sure: 120, tam: true },
+  { tip: "sayfa", dosya: "havuz/ekran.html?duzen=tam&v=10", sure: 120, tam: true },
   { tip: "video", dosya: "medya/ARABASI_Duyuru_EKRAN.mp4", tam: true, bas: "2026-12-21", bit: "2026-12-23" }, /* Arabaşı Gecesi duyurusu (23.12): çay ocağı hanımlara, erkeklere mescitte ikram */
   { tip: "video", dosya: "medya/SABAH_1Ocak_Davet_EKRAN.mp4", tam: true, bas: "2026-12-31", bit: "2027-01-01" }, /* 1 Ocak sabah namazı daveti (20 sn, sabit görsel) */
   { tip: "kampanya", sure: 20 },
