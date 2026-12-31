@@ -31,6 +31,7 @@ window.FATIH_PLAYLIST = [
   { tip: "sayfa", dosya: "havuz/ekran.html?duzen=tam&v=7", sure: 120, tam: true, bit: "2026-12-31" },
   { tip: "video", dosya: "medya/ARABASI_Duyuru_EKRAN.mp4", tam: true, bas: "2026-12-21", bit: "2026-12-23" }, /* Arabaşı Gecesi duyurusu (23.12): çay ocağı hanımlara, erkeklere mescitte ikram */
   { tip: "video", dosya: "medya/FATIH_TrenPeronda_EKRAN.mp4", tam: true, bant: "yan", bit: "2026-12-31" },
+  { tip: "video", dosya: "medya/SABAH_1Ocak_Davet_EKRAN.mp4", tam: true, bas: "2026-12-31", bit: "2027-01-01" }, /* 1 Ocak sabah namazı daveti (20 sn, sabit görsel) */
   { tip: "kampanya", sure: 20 },
   { tip: "video", dosya: "medya/FATIH_Kulliye5EkBina_GENIS.mp4", bit: "2026-12-31" },
   { tip: "pano", gun: [5], sure: 20, dosya: "medya/cuma-pano.jpg", baslik: "Hayırlı Cumalar", aciklama: "Cuma namazı için camimizde buluşalım." },
@@ -38,6 +39,7 @@ window.FATIH_PLAYLIST = [
   { tip: "site", sure: 15 },
   { tip: "video", dosya: "medya/FATIH_5Bina3D_GENIS.mp4", bit: "2026-12-31" },
   { tip: "video", dosya: "medya/ARABASI_Duyuru_EKRAN.mp4", tam: true, bas: "2026-12-21", bit: "2026-12-23" }, /* Arabaşı Gecesi duyurusu (23.12): çay ocağı hanımlara, erkeklere mescitte ikram */
+  { tip: "video", dosya: "medya/SABAH_1Ocak_Davet_EKRAN.mp4", tam: true, bas: "2026-12-31", bit: "2027-01-01" }, /* 1 Ocak sabah namazı daveti (20 sn, sabit görsel) */
   { tip: "soz", tur: "hadis", sure: 30 },
   { tip: "bilgi", kart: "bdv", sure: 20 },
   { tip: "soz", tur: "dua", sure: 22 },
