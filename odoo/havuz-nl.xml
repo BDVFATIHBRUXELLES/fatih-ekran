@@ -475,8 +475,8 @@ html:not(.ekran) .basenote { margin-top: 12px; }
   .p-tk { display: block; width: 4px; margin-left: -2px; }
   .p-x { top: calc(var(--bh) + 11px); font-size: .95rem; }
   .p-x3 { display: block; }
-  .p-kartlar { grid-template-columns: 1fr 1fr 1.25fr; gap: 16px; margin-top: 18px; }
-  .pano.tek .p-kartlar { grid-template-columns: 1fr 1.25fr; }
+  .p-kartlar { grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 18px; }
+  .pano.tek .p-kartlar { grid-template-columns: 1fr; }
   .pano.tek .p-kalan { grid-column: auto; }
   .p-kart { padding: 20px 20px 18px; border-radius: 24px; }
   .p-kart h3 { font-size: .8rem; }
@@ -503,8 +503,8 @@ html:not(.ekran) .basenote { margin-top: 12px; }
 @media (min-width: 1200px) {
   html:not(.ekran) .wrap { max-width: 1160px; }
   .pano { --tw: 120px; }
-  .p-kartlar { grid-template-columns: 1fr 1fr 1.25fr 1.6fr; gap: 14px; }
-  .pano.tek .p-kartlar { grid-template-columns: 1fr 1.25fr 1.6fr; }
+  .p-kartlar { grid-template-columns: 1fr 1fr 1.6fr; gap: 14px; }
+  .pano.tek .p-kartlar { grid-template-columns: 1fr 1.6fr; }
   .p-qr { display: flex; align-items: center; gap: 16px; }
   .p-qr &gt; div { min-width: 0; }
   .p-qr img { flex: none; width: 108px; height: 108px; padding: 6px; border-radius: 14px; background: #fff; box-shadow: 0 0 0 2px var(--ink); image-rendering: pixelated; }
@@ -694,7 +694,6 @@ html:not(.ekran) .hv.hv-sabit *{animation:none!important} html:not(.ekran) .hv.h
       <img src="/web/content/3511/havuz-logo.png" alt="Logo van de Fatih Moskee Brussel" width="46" height="46"/>
       <b>Fatih Moskee Brussel<span>Project 5 gebouwen</span></b>
     </a>
-    <div class="days" aria-label="Dagen tot het einde van de campagne">nog <b id="days">37</b> dagen</div>
     <div class="yayin" aria-hidden="true"><b class="canli"><i/>LIVE</b><span class="saat"><b id="p-saat"/><span id="p-tarih"/></span></div>
   </header>
 
@@ -718,7 +717,6 @@ html:not(.ekran) .hv.hv-sabit *{animation:none!important} html:not(.ekran) .hv.h
       <div class="p-kartlar">
         <div class="p-kart p-kalan"><h3>NOG NODIG</h3><p class="n"><span id="p-left">1.350.000</span> <small>€</small></p><p class="alt"><b id="p-oran">33,7%</b> van het doel</p></div>
         <div class="p-kart p-bugun" id="p-bugunk" hidden=""><h3 id="p-bugunb"/><p class="n">+<span id="p-bugun">0</span> <small>€</small></p><p class="alt" id="p-gunt"/></div>
-        <div class="p-kart p-son"><h3>TOT EN MET 31 DECEMBER</h3><p class="n"><span id="p-g"/> <small id="p-gb"/> <span id="p-s"/></p><p class="alt">Sluit op 31 december 2026 om 23.59 uur</p></div>
         <div class="p-kart p-qr"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAhAQAAAAB/n//CAAAAzElEQVR42mP8z8DA0MjEwMDAwMB0MCuFiYFF/uZ6KQamT/onTjAwMXy3YmBgYnh1gYGBiU87wYKB6eENoxYGJvsJBv8YmK61xdxhYLzF9atfmOWduw8LA5Nq+9VXDEwvLh/jY2CewPnikhbL+9mTTl1n4i4/7cTAdKHEzo6B8QXbu05ppm/aE0IYGB5tY3jdwPQt3MeEgUn9iOAmBqaDC3sqGJjkvx5pYWD69O5+AAMTg6rzFgYWhou3LRiY+CTX+DEwPbyXsY6BEcnlAIz7QFf+FQPlAAAAAElFTkSuQmCC" alt="" width="116" height="116"/><div><h3>SCAN DE CODE</h3><p class="u">bxlfatih.com/donatiepot</p><p class="alt">10 € · 20 € · 50 € · 100 € · 1.000 €</p></div></div>
       </div>
     </section>
@@ -838,7 +836,7 @@ html:not(.ekran) .hv.hv-sabit *{animation:none!important} html:not(.ekran) .hv.h
   <p class="ekranalt" aria-hidden="true">Alleen is het weinig, <b>samen worden het vijf gebouwen.</b></p>
 
   <footer>
-    <p><b>Fatih Moskee Brussel</b> · Project 5 gebouwen · Streefdatum: 31 december 2026</p>
+    <p><b>Fatih Moskee Brussel</b> · Project 5 gebouwen</p>
     <p>De betaling gebeurt op de beveiligde betaalpagina van Mollie. Deze pagina toont geen namen van schenkers of persoonsgegevens, alleen het bedrag en het tijdstip. Giften worden ontvangen volgens onze <a href="https://www.bxlfatih.com/nl/terms">Voorwaarden</a> en ons <a href="https://www.bxlfatih.com/nl/privacy">Privacybeleid</a>.</p>
     <p class="legal"><b>Diyanet Fatih (Camii - Moskee) de Brussel - Schaerbek ASBL/VZW</b><br/>Haachtsesteenweg 88, 1030 Schaarbeek, België<br/>Ondernemingsnr. 0414.002.928 · RPR Brussel<br/>IBAN BE54 0689 5841 5597<br/>bxl.fatihcamii@hotmail.com · +32 494 12 06 14<br/><a href="https://www.bxlfatih.com/nl/cookie-policy">Cookiebeleid</a></p>
   </footer>
@@ -882,7 +880,6 @@ var CONFIG = {
   },   // Mollie sabit tutarlı ödeme linkleri
   other: "https://payment-links.mollie.com/payment/NmX4fQidk8KBU9HdegFTH",
   pageUrl: "https://www.bxlfatih.com/donatiepot",                   // yayınlanan sayfanın adresi (paylaşım için)
-  deadline: [2026, 11, 31],       // 31 Aralık 2026
   base: 2650000,                  // başlangıç: başkanın 24.11.2026 akşamı bildirdiği toplam
   baseDate: "24 Kasım 2026",      // bu tarihten sonraki online bağışlar üstüne eklenir (çift sayım olmasın)
   goal: 4000000,                  // 5 Ek Bina hedefi
@@ -902,7 +899,7 @@ var TXT = {
         shareTitle: "5 Ek Bina Bağış Havuzu · Brüksel Fatih Camii",
         shareText: "Brüksel Fatih Camii 5 Ek Bina kampanyasında bağış havuzu açıldı. Ben attım, sıra sende. ",
         gun: function (n) { return "GÜN"; }, bugun: "BUGÜN GELEN", dun: "DÜN GELEN",
-        kayan: ["SEN DE AT, HAVUZ DOLSUN", "TEK BAŞINA KÜÇÜK, HEP BİRLİKTE BEŞ BİNA", "SON GÜN 31 ARALIK", "BANCONTACT İLE TELEFONDAN", "FAITES UN DON", "DOE EEN GIFT", "ALLAH RAZI OLSUN"] },
+        kayan: ["SEN DE AT, HAVUZ DOLSUN", "TEK BAŞINA KÜÇÜK, HEP BİRLİKTE BEŞ BİNA", "BANCONTACT İLE TELEFONDAN", "FAITES UN DON", "DOE EEN GIFT", "ALLAH RAZI OLSUN"] },
   fr: { gecildi: " € dépassés", ibanOk: "IBAN copié", linkOk: "Lien copié",
         qrAlt: function (a) { return "QR code pour un virement de " + a + " €"; },
         ago: ["à l'instant", function (n) { return "il y a " + n + " min"; }, function (n) { return "il y a " + n + " h"; }, function (n) { return "il y a " + n + " j"; }],
@@ -910,7 +907,7 @@ var TXT = {
         shareTitle: "Cagnotte du projet 5 bâtiments · Mosquée Fatih de Bruxelles",
         shareText: "La Mosquée Fatih de Bruxelles a ouvert une cagnotte pour son projet 5 bâtiments. J'ai donné, à vous maintenant. ",
         gun: function (n) { return n === 1 ? "JOUR" : "JOURS"; }, bugun: "AUJOURD'HUI", dun: "HIER",
-        kayan: ["VERSEZ VOTRE PART, REMPLISSONS LA CAGNOTTE", "SEUL, C'EST PEU. ENSEMBLE, CE SONT CINQ BÂTIMENTS", "DERNIER JOUR\u00a0: 31 DÉCEMBRE", "PAR BANCONTACT, DEPUIS VOTRE TÉLÉPHONE", "SEN DE AT, HAVUZ DOLSUN", "DOE OOK MEE", "QU'ALLAH VOUS EN RÉCOMPENSE"] },
+        kayan: ["VERSEZ VOTRE PART, REMPLISSONS LA CAGNOTTE", "SEUL, C'EST PEU. ENSEMBLE, CE SONT CINQ BÂTIMENTS", "PAR BANCONTACT, DEPUIS VOTRE TÉLÉPHONE", "SEN DE AT, HAVUZ DOLSUN", "DOE OOK MEE", "QU'ALLAH VOUS EN RÉCOMPENSE"] },
   nl: { gecildi: " € overschreden", ibanOk: "IBAN gekopieerd", linkOk: "Link gekopieerd",
         qrAlt: function (a) { return "QR-code voor een overschrijving van " + a + " €"; },
         ago: ["zonet", function (n) { return n + " min geleden"; }, function (n) { return n + " u geleden"; }, function (n) { return n + " d geleden"; }],
@@ -918,7 +915,7 @@ var TXT = {
         shareTitle: "Donatiepot project 5 gebouwen · Fatih Moskee Brussel",
         shareText: "De Fatih Moskee Brussel heeft een donatiepot geopend voor het project 5 gebouwen. Ik heb gegeven, nu jij. ",
         gun: function (n) { return n === 1 ? "DAG" : "DAGEN"; }, bugun: "VANDAAG", dun: "GISTEREN",
-        kayan: ["DOE OOK MEE, SAMEN VULLEN WE DE POT", "ALLEEN IS HET WEINIG, SAMEN WORDEN HET VIJF GEBOUWEN", "LAATSTE DAG: 31 DECEMBER", "MET BANCONTACT, VANOP UW TELEFOON", "SEN DE AT, HAVUZ DOLSUN", "FAITES UN DON", "MOGE ALLAH U BELONEN"] }
+        kayan: ["DOE OOK MEE, SAMEN VULLEN WE DE POT", "ALLEEN IS HET WEINIG, SAMEN WORDEN HET VIJF GEBOUWEN", "MET BANCONTACT, VANOP UW TELEFOON", "SEN DE AT, HAVUZ DOLSUN", "FAITES UN DON", "MOGE ALLAH U BELONEN"] }
 }[DIL];
 
 /* Cami ekranı görünümü: adres ?ekran=1 (yarım alan, 960×1080) ya da ?ekran=2 (tam ekran, 1920×1080) ile biterse
@@ -1046,13 +1043,10 @@ var pano = PANO ? (function () {
     kok.classList.add("yeni"); kivilcim();
     clearTimeout(zf); zf = setTimeout(function () { kok.classList.remove("yeni"); }, 3800);
   }
-  /* Saat ve geri sayım: 31 Aralık 23:59:59 (Brüksel, UTC+1) */
-  var BITIS = Date.UTC(CONFIG.deadline[0], CONFIG.deadline[1], CONFIG.deadline[2], 22, 59, 59);
+  /* Saat ve tarih (Brüksel). Kampanya süresizdir (31.12.2026): geri sayım yok. */
   function iki(n) { return (n &lt; 10 ? "0" : "") + n; }
   function saniye() {
-    var simdi = new Date(), k = Math.max(0, Math.floor((BITIS - simdi.getTime()) / 1000)), g = Math.floor(k / 86400);
-    $("p-g").textContent = g; $("p-gb").textContent = TXT.gun(g);
-    $("p-s").textContent = iki(Math.floor(k % 86400 / 3600)) + ":" + iki(Math.floor(k % 3600 / 60)) + ":" + iki(k % 60);
+    var simdi = new Date();
     var sa = bruSaat(simdi); if (sa) $("p-saat").textContent = sa;
     var x = bruParca(simdi, LOCD, { day: "numeric", month: "long", weekday: "long" });
     if (x) $("p-tarih").textContent = (x.day + " " + x.month + " · " + x.weekday).toLocaleUpperCase(LOCD);
@@ -1069,13 +1063,6 @@ var pano = PANO ? (function () {
   })();
   return { yaz: yaz, toplam: toplam, gunluk: gunluk, yeniBagis: yeniBagis, kivilcim: kivilcim };
 })() : null;
-
-/* Geri sayım: takvim günü farkı */
-(function () {
-  var n = new Date();
-  var d = Math.round((Date.UTC(CONFIG.deadline[0], CONFIG.deadline[1], CONFIG.deadline[2]) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5);
-  $("days").textContent = Math.max(0, d);
-})();
 
 /* ---------- Durum ---------- */
 var state = { total: 0, shown: 0, count: 0, fill: 0, fillTo: 0, recent: [] };

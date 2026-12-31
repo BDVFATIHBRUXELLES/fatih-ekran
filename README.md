@@ -26,7 +26,7 @@ Ekranlar `playlist.js` dosyasını 2 dakikada, `vakitler.js` dosyasını saatte 
 
 - **Kampanya oranı:** `.github/workflows/kampanya.yml` saatte bir bxlfatih.com ana sayfasını okur. "%.. tamamlandı", toplanan tutar, hedef ve "itibarıyla" tarihi değiştiyse `veri/kampanya.js` güncellenir. Sitedeki rakamı değiştirmek yeterlidir.
 - **Namaz vakitleri, hicri tarih, günün ayeti ve hadisi:** `.github/workflows/diyanet.yml` günde dört kez Diyanet İşleri Başkanlığı'nın sayfalarını okur (`namazvakitleri.diyanet.gov.tr` Brüksel tablosu ve `diyanet.gov.tr` günlük içerik). `veri/vakitler.js` ve `veri/gunun-sozu.js` dosyalarını yazar.
-- **Kalan gün:** Ekran her gün kendisi hesaplar.
+- **Kalan gün:** `veri/ayarlar.js` içinde `kampanya.sonGun` yazılıysa ekran her gün kendisi hesaplar; şu an süresiz (null).
 
 ## Bilinen eksikler
 

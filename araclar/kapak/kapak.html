@@ -64,7 +64,6 @@ html, body { margin:0; overflow:hidden; background:#F2FBFD; }
 <div id="p">
   <div class="bg"><img id="fon" src="../../havuz/media/pano-fon.jpg" alt=""></div><div class="ov"></div>
   <div class="brand"><img id="logo" src="../../havuz/media/logo-white.png" alt=""><b><i id="ad" style="font-style:normal"></i><span id="altad"></span></b></div>
-  <div class="hap" id="ustsag"><b id="songun"></b></div>
   <div class="lblrow"><div class="lbl"><i id="lbl" style="font-style:normal"></i> <span id="tarih"></span></div></div>
   <div class="cnt" id="cnt"></div>
   <div class="bar">
@@ -80,13 +79,13 @@ html, body { margin:0; overflow:hidden; background:#F2FBFD; }
 (function () {
   var Q = {}; (location.search || "").replace(/^\?/, "").split("&").forEach(function (s) { var i = s.indexOf("="); if (i > 0) Q[s.slice(0, i)] = decodeURIComponent(s.slice(i + 1)); });
   var M = {
-    tr: { ad: "BRÜKSEL FATİH CAMİİ", alt: "5 EK BİNA BAĞIŞ HAVUZU", lbl: "HAVUZDA BİRİKEN", songun: "SON GÜN 31 ARALIK", kalan: "HEDEFE KALAN", hedef: "HEDEF",
+    tr: { ad: "BRÜKSEL FATİH CAMİİ", alt: "5 EK BİNA BAĞIŞ HAVUZU", lbl: "HAVUZDA BİRİKEN", kalan: "HEDEFE KALAN", hedef: "HEDEF",
           soz: "Sen de at, <em>havuz dolsun.</em>", sozFs: 60, sozTop: 508, url: "bxlfatih.com/havuz", yuzde: function (x) { return "%" + x; },
           aylar: ["OCAK", "ŞUBAT", "MART", "NİSAN", "MAYIS", "HAZİRAN", "TEMMUZ", "AĞUSTOS", "EYLÜL", "EKİM", "KASIM", "ARALIK"] },
-    fr: { ad: "MOSQUÉE FATIH DE BRUXELLES", alt: "CAGNOTTE DU PROJET 5 BÂTIMENTS", lbl: "DÉJÀ DANS LA CAGNOTTE", songun: "JUSQU'AU 31 DÉCEMBRE", kalan: "RESTE À RÉUNIR", hedef: "OBJECTIF",
+    fr: { ad: "MOSQUÉE FATIH DE BRUXELLES", alt: "CAGNOTTE DU PROJET 5 BÂTIMENTS", lbl: "DÉJÀ DANS LA CAGNOTTE", kalan: "RESTE À RÉUNIR", hedef: "OBJECTIF",
           soz: "Versez votre part,<br><em>remplissons la cagnotte.</em>", sozFs: 44, sozTop: 494, url: "bxlfatih.com/cagnotte", yuzde: function (x) { return x + " %"; },
           aylar: ["JANVIER", "FÉVRIER", "MARS", "AVRIL", "MAI", "JUIN", "JUILLET", "AOÛT", "SEPTEMBRE", "OCTOBRE", "NOVEMBRE", "DÉCEMBRE"] },
-    nl: { ad: "FATIH MOSKEE BRUSSEL", alt: "DONATIEPOT PROJECT 5 GEBOUWEN", lbl: "AL IN DE POT", songun: "TOT EN MET 31 DECEMBER", kalan: "NOG NODIG", hedef: "DOEL",
+    nl: { ad: "FATIH MOSKEE BRUSSEL", alt: "DONATIEPOT PROJECT 5 GEBOUWEN", lbl: "AL IN DE POT", kalan: "NOG NODIG", hedef: "DOEL",
           soz: "Doe ook mee,<br><em>samen vullen we de pot.</em>", sozFs: 44, sozTop: 494, url: "bxlfatih.com/donatiepot", yuzde: function (x) { return x + "%"; },
           aylar: ["JANUARI", "FEBRUARI", "MAART", "APRIL", "MEI", "JUNI", "JULI", "AUGUSTUS", "SEPTEMBER", "OKTOBER", "NOVEMBER", "DECEMBER"] }
   };
@@ -98,7 +97,7 @@ html, body { margin:0; overflow:hidden; background:#F2FBFD; }
   function $(id) { return document.getElementById(id); }
   function fmt(n) { return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
   document.documentElement.lang = DIL;
-  $("ad").textContent = m.ad; $("altad").textContent = m.alt; $("songun").textContent = m.songun; $("lbl").textContent = m.lbl;
+  $("ad").textContent = m.ad; $("altad").textContent = m.alt; $("lbl").textContent = m.lbl;
   $("kalan_et").textContent = m.kalan; $("hedef_et").textContent = m.hedef; $("hedef").textContent = fmt(HEDEF) + " €";
   $("soz").innerHTML = m.soz; $("soz").style.fontSize = m.sozFs + "px"; $("soz").style.top = m.sozTop + "px"; $("url").textContent = m.url;
   if (gecerli) {

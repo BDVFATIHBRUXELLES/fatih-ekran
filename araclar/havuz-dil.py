@@ -49,9 +49,6 @@ PARCALAR = [
     ('<b>Brüksel Fatih Camii<span>5 Ek Bina Kampanyası</span></b>',
      '<b>Mosquée Fatih de Bruxelles<span>Projet 5 bâtiments</span></b>',
      '<b>Fatih Moskee Brussel<span>Project 5 gebouwen</span></b>', 1),
-    ('<div class="days" aria-label="Kampanyanın bitmesine kalan gün"><b id="days">37</b> gün kaldı</div>',
-     '<div class="days" aria-label="Jours restants avant la fin de la campagne"><b id="days">37</b> jours restants</div>',
-     '<div class="days" aria-label="Dagen tot het einde van de campagne">nog <b id="days">37</b> dagen</div>', 1),
     # --- sahne ---
     ('<p class="eyebrow">5 Ek Bina Bağış Havuzu</p>', '<p class="eyebrow">Cagnotte du projet 5 bâtiments</p>', '<p class="eyebrow">Donatiepot project 5 gebouwen</p>', 1),
     ('<h1>Sen de at, <em>havuz dolsun.</em></h1>', '<h1>Versez votre part, <em>remplissons la cagnotte.</em></h1>', '<h1>Doe ook mee, <em>samen vullen we de pot.</em></h1>', 1),
@@ -81,8 +78,6 @@ PARCALAR = [
     ('HEDEF <b id="p-goal">', 'OBJECTIF <b id="p-goal">', 'DOEL <b id="p-goal">', 1),
     ('<h3>HEDEFE KALAN</h3>', '<h3>RESTE À RÉUNIR</h3>', '<h3>NOG NODIG</h3>', 1),
     ('<p class="alt">Kalan oran <b id="p-oran">%33,7</b></p>', '<p class="alt">Soit <b id="p-oran">33,7\u00a0%</b> de l\'objectif</p>', '<p class="alt"><b id="p-oran">33,7%</b> van het doel</p>', 1),
-    ('<h3>SON GÜN 31 ARALIK</h3>', '<h3>JUSQU\'AU 31 DÉCEMBRE</h3>', '<h3>TOT EN MET 31 DECEMBER</h3>', 1),
-    ('<p class="alt">31 Aralık 2026, 23:59’a kadar</p>', '<p class="alt">Le 31 décembre 2026 à 23\u00a0h\u00a059</p>', '<p class="alt">Sluit op 31 december 2026 om 23.59 uur</p>', 1),
     ('<h3>TELEFONUNLA OKUT</h3>', '<h3>SCANNEZ LE CODE</h3>', '<h3>SCAN DE CODE</h3>', 1),
     ('<p class="u">bxlfatih.com/havuz</p>', '<p class="u">bxlfatih.com/cagnotte</p>', '<p class="u">bxlfatih.com/donatiepot</p>', 1),
     # panodaki QR kodu sayfanın kendi adresine gider (resim sayfanın içinde, ayrı dosya yok)
@@ -123,9 +118,9 @@ PARCALAR = [
      '<p class="ekranalt" aria-hidden="true">Seul, c\'est peu. <b>Ensemble, ce sont cinq bâtiments.</b></p>',
      '<p class="ekranalt" aria-hidden="true">Alleen is het weinig, <b>samen worden het vijf gebouwen.</b></p>', 1),
     # --- alt bilgi ---
-    ('<p><b>Brüksel Fatih Camii</b> · 5 Ek Bina Kampanyası · Son gün 31 Aralık 2026</p>',
-     '<p><b>Mosquée Fatih de Bruxelles</b> · Projet 5 bâtiments · Échéance : 31 décembre 2026</p>',
-     '<p><b>Fatih Moskee Brussel</b> · Project 5 gebouwen · Streefdatum: 31 december 2026</p>', 1),
+    ('<p><b>Brüksel Fatih Camii</b> · 5 Ek Bina Kampanyası</p>',
+     '<p><b>Mosquée Fatih de Bruxelles</b> · Projet 5 bâtiments</p>',
+     '<p><b>Fatih Moskee Brussel</b> · Project 5 gebouwen</p>', 1),
     ('<p>Ödeme Mollie\'nin güvenli ödeme sayfasında yapılır. Bu sayfada bağışçı adı ya da kişisel bilgi gösterilmez, yalnızca tutar ve zaman görünür. Bağışlar <a href="https://www.bxlfatih.com/terms">Şartlar</a> ve <a href="https://www.bxlfatih.com/privacy">Gizlilik Politikası</a> çerçevesinde alınır.</p>',
      '<p>Le paiement s\'effectue sur la page de paiement sécurisée de Mollie. Cette page n\'affiche ni le nom des donateurs ni aucune donnée personnelle, seulement le montant et l\'heure. Les dons sont reçus conformément à nos <a href="https://www.bxlfatih.com/fr/terms">Conditions</a> et à notre <a href="https://www.bxlfatih.com/fr/privacy">Politique de confidentialité</a>.</p>',
      '<p>De betaling gebeurt op de beveiligde betaalpagina van Mollie. Deze pagina toont geen namen van schenkers of persoonsgegevens, alleen het bedrag en het tijdstip. Giften worden ontvangen volgens onze <a href="https://www.bxlfatih.com/nl/terms">Voorwaarden</a> en ons <a href="https://www.bxlfatih.com/nl/privacy">Privacybeleid</a>.</p>', 1),

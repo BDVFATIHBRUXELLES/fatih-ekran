@@ -351,6 +351,9 @@ body[data-yerlesim="yari"] #kampanya .k-gun{font-size:350px}
 body[data-yerlesim="yari"] #kampanya .k-sayac-yazi{margin-left:30px;padding-bottom:14px}
 body[data-yerlesim="yari"] #kampanya .k-gun-yazi{margin-top:0;font-size:88px}
 body[data-yerlesim="yari"] #kampanya .k-son{font-size:34px}
+body[data-yerlesim="yari"] #kampanya.suresiz .k-gun{font-size:290px}
+body[data-yerlesim="yari"] #kampanya.suresiz .k-gun-yazi{font-size:66px}
+body[data-yerlesim="yari"] #kampanya.suresiz .k-oran{font-size:36px}
 body[data-yerlesim="yari"] #kampanya .k-cubuk{margin-top:52px;height:38px}
 body[data-yerlesim="yari"] #kampanya .k-bilgi{display:flex;justify-content:space-between;align-items:flex-start;margin-top:22px}
 body[data-yerlesim="yari"] #kampanya .k-oran{margin-top:0;font-size:46px;white-space:nowrap}
@@ -924,11 +927,15 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
   }
   function kampanyaDurumu() {
     var K = A.kampanya;
-    if (!K || !K.sonGun) return null;
+    if (!K) return null;
     var ms = simdi(), bugun = gunAnahtari(ms);
-    var a = bugun.split("-"), b = K.sonGun.split("-");
-    var gun = Math.round((Date.UTC(+b[0], +b[1] - 1, +b[2]) - Date.UTC(+a[0], +a[1] - 1, +a[2])) / 86400000);
-    if (gun < 0) return null; /* son gün geçtiyse kampanya gösterilmez */
+    /* sonGun yazılı değilse kampanya süresizdir: gun null olur, geri sayım ve tarih hiçbir yerde yazılmaz */
+    var gun = null;
+    if (K.sonGun) {
+      var a = bugun.split("-"), b = K.sonGun.split("-");
+      gun = Math.round((Date.UTC(+b[0], +b[1] - 1, +b[2]) - Date.UTC(+a[0], +a[1] - 1, +a[2])) / 86400000);
+      if (gun < 0) return null; /* son gün geçtiyse kampanya gösterilmez */
+    }
     /* Oran ve tutarlar önce bağış havuzundan (veri/havuz.json, gerçek sayım) alınır; o okunamazsa
        siteden otomatik okunan dosyadan (veri/kampanya.js), o da yoksa ayarlardan */
     var H = havuzDurumu();
@@ -941,15 +948,17 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
   function kampanyaCiz() {
     var d = kampanyaDurumu();
     if (!d) return false;
-    var s = d.K.sonGun.split("-");
+    var s = d.K.sonGun ? d.K.sonGun.split("-") : null, suresiz = d.gun === null;
     el("k-ust").textContent = d.K.altBaslik || "";
     el("k-baslik").textContent = d.K.baslik || "";
-    el("k-gun").textContent = d.gun === 0 ? "" : String(d.gun);
-    el("k-gun-yazi").textContent = d.gun === 0 ? "Bugün son gün" : "gün kaldı";
+    /* süresizse büyük rakamın yerinde oran, altında hedefe kalan tutar durur */
+    el("kampanya").className = suresiz ? "suresiz" : "";
+    el("k-gun").textContent = suresiz ? (d.yuzde === null ? "" : "%" + d.yuzde) : (d.gun === 0 ? "" : String(d.gun));
+    el("k-gun-yazi").textContent = suresiz ? (d.yuzde === null ? "" : "tamamlandı") : (d.gun === 0 ? "Bugün son gün" : "gün kaldı");
     el("k-dolu").style.width = (d.yuzde === null ? 0 : d.yuzde) + "%";
     el("k-dolu").parentNode.style.display = d.yuzde === null ? "none" : "block";
-    el("k-oran").textContent = d.yuzde === null ? "" : "Tamamlanan: %" + d.yuzde;
-    el("k-son").textContent = "Son gün " + (+s[2]) + " " + AYLAR[+s[1] - 1] + " " + s[0];
+    el("k-oran").textContent = suresiz ? (d.O.kalan ? "Hedefe kalan " + d.O.kalan : "") : (d.yuzde === null ? "" : "Tamamlanan: %" + d.yuzde);
+    el("k-son").textContent = suresiz ? "" : "Son gün " + (+s[2]) + " " + AYLAR[+s[1] - 1] + " " + s[0];
     var tutar = "";
     if (d.O.toplanan) tutar = "Toplanan " + d.O.toplanan;
     if (d.O.hedef) tutar += (tutar ? "\n" : "") + "Hedef " + d.O.hedef;
@@ -965,7 +974,8 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
     el("kt-yuzde").textContent = d.yuzde === null ? "" : "%" + d.yuzde;
     el("kt-yuzde").parentNode.className = "kt-yuzde" + (d.yuzde !== null && d.yuzde >= 100 ? " uc" : "");
     el("kt-dolu").style.width = (d.yuzde === null ? 0 : d.yuzde) + "%";
-    el("kt-gun").textContent = d.gun === 0 ? "" : String(d.gun);
+    el("kt-gun").parentNode.style.display = suresiz ? "none" : "";
+    el("kt-gun").textContent = d.gun === 0 || suresiz ? "" : String(d.gun);
     el("kt-gun-yazi").textContent = d.gun === 0 ? "Bugün son gün" : "gün kaldı";
     el("kt-gun").parentNode.className = "kt-gun" + (d.gun === 0 ? " son" : "");
     el("kt-son").textContent = el("k-son").textContent;
@@ -982,7 +992,7 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
   function metinDoldur(m) {
     var d = kampanyaDurumu();
     if (m.indexOf("{gun}") === -1 && m.indexOf("{yuzde}") === -1) return m;
-    if (!d || (m.indexOf("{yuzde}") !== -1 && d.yuzde === null)) return null; /* kampanya bittiyse bu duyuru atlanır */
+    if (!d || (m.indexOf("{gun}") !== -1 && d.gun === null) || (m.indexOf("{yuzde}") !== -1 && d.yuzde === null)) return null; /* kampanya bittiyse bu duyuru atlanır */
     if (d.gun === 0) m = m.replace("kalan süre {gun} gün", "bugün son gün");
     return m.replace(/\{gun\}/g, String(d.gun)).replace(/\{yuzde\}/g, String(d.yuzde));
   }
@@ -1187,7 +1197,8 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
     var kutu = el("video-tam"), d = o && o.bant ? kampanyaDurumu() : null;
     if (!d) { kutu.className = ""; return; }
     var B = A.videoBant || {};
-    el("vb-gun").textContent = d.gun === 0 ? "" : String(d.gun);
+    el("vb-gun").parentNode.style.display = d.gun === null ? "none" : ""; /* süresiz kampanyada geri sayım yok */
+    el("vb-gun").textContent = d.gun === 0 || d.gun === null ? "" : String(d.gun);
     el("vb-gun-yazi").textContent = d.gun === 0 ? "Bugün\nson gün" : "gün\nkaldı";
     el("vb-gun-yazi").style.marginLeft = d.gun === 0 ? "0" : "";
     el("vb-biriken-kutu").style.display = d.O.toplanan ? "" : "none";
@@ -1258,7 +1269,7 @@ body[data-duzen="ust"] #panel #kose-qr{display:none !important}
      Ekran, veri/surum.js dosyasına iki dakikada bir bakar. Oradaki sürüm bu sayfanınkinden
      farklıysa sayfayı yeni adresle baştan yükler; böylece tarayıcının eski kopyası kullanılmaz.
      Sayfa her değiştiğinde SURUM ve veri/surum.js birlikte artırılır. */
-  var SURUM = "35";
+  var SURUM = "36";
   el("surum-etiket").textContent = "sürüm " + SURUM;
   function surumDenetle() {
     var s = document.createElement("script");
