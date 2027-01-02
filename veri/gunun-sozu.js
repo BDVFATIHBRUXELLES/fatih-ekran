@@ -1,17 +1,17 @@
 /* Günün ayeti, hadisi ve duası. Bu dosya otomatik yazılır, elle değiştirmeyin.
    Kaynak: Diyanet İşleri Başkanlığı, diyanet.gov.tr */
 window.FATIH_GUNUN_SOZU = {
- "tarih": "2027-01-01",
+ "tarih": "2027-01-02",
  "ayet": {
-  "metin": "... O Allah ki, yer ve göklerin hükümranlığı O’nundur.O’ndan başka hiçbir ilâh yoktur. O, diriltir ve öldürür. Şu hâlde Allah’a bir de O’na ve sözlerine inanan Resûl’üne, o ümmî (okuması yazması olmayan) Peygamber’e iman edin ve ona uyun ki doğru yolu bulasınız.",
-  "kaynak": "A’râf, 7/158"
+  "metin": "Sen af yolunu tut, iyiliği emret, cahillerden yüz çevir.",
+  "kaynak": "A’râf, 7/199"
  },
  "hadis": {
   "metin": "İki haslet vardır ki bir müminde asla beraber olmaz: Cimrilik ve kötü ahlak",
   "kaynak": "Tirmizî, “Birr”, 41"
  },
  "dua": {
-  "metin": "(Allah'ım!) Kulun ve Peygamberin Muhammed (s.a.s)’in istediği şeyleri Senden istiyorum. Kulun ve Peygamberin Muhammed (s.a.s.)’in Sana sığındığı şeylerden ben de Sana sığınıyorum. Hakkımda hükmettiğin işlerin sonucunu hayır yapmanı istiyorum.",
-  "kaynak": "Hâkim, \"De’avât\", No: 1914; bk. İbn Hıbbân, \"Ed’ıye\", No: 869; İbn Ebî Şeybe, \"Dua\", 32, No: 29336"
+  "metin": "...(Allah’ım!) Duamı kabul eyle. Allah’ım! Senden gelecekte olacak şeylerin hayırlı olanlarını, yaptıklarımın hayırlısını, gizli şeylerin hayırlısını, açık olan şeylerin hayırlısını ve cennette yüksek dereceler istiyorum…",
+  "kaynak": "Hâkim, \"De’avât\", No:1911"
  }
 };
